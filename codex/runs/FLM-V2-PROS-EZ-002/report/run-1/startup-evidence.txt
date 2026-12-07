@@ -1,0 +1,68 @@
+﻿Evidence captured: 2026-12-07 14:08:36 -06:00
+Run-root entries:
+input
+output
+report
+work
+FLM-V2-PROS-EZ-002.md
+
+All staged input files:
+input\base\README.md
+input\base\STAGED-NOTE.md
+input\base\include\autons.hpp
+input\base\include\config.hpp
+input\base\include\main.h
+input\base\include\robot.hpp
+input\base\src\autons.cpp
+input\base\src\driver_features.cpp
+input\base\src\main.cpp
+input\base\src\mechanisms.cpp
+input\harness\AGENTS.md
+input\harness\CONTEXT.md
+input\harness\FEATURE-COMPARISON.md
+input\harness\HARNESS.md
+input\harness\OPEN_LOOPS.md
+input\harness\PROCEDURE.md
+
+Required project/archive presence:
+input/base/Makefile : False
+input/base/project.pros : False
+input/base/include/api.h : False
+input/base/include/EZ-Template : False
+input/base/firmware : False
+ZIP archives anywhere in this run directory: 0
+
+Toolchain command discovery (PATH only):
+pros : NOT FOUND on PATH
+arm-none-eabi-g++ : NOT FOUND on PATH
+make : NOT FOUND on PATH
+
+Staging note (verbatim):
+# STAGED-NOTE.md (CEB-ROB-001, Nov 23 2026)
+
+This folder is Codex's FLM-V2-PROS-EZ-001 output, extracted from the local zip
+`codex/drive-zips/FLM-V2-PROS-EZ-001-full-project.zip`. Hand-written files
+only (src, include, README). Firmware blobs and library headers not copied.
+Codex's README.md is kept as delivered, untouched.
+
+Change made here, exactly one line:
+
+- `include/config.hpp`: DEFENSE_RETURN_VEL_PCT 60.0 to 40.0 (the v18 line).
+
+Note: Codex's README in this folder is the older template-prep text (it says
+nothing here has been compiled and the defense return is still 60). The src
+files are the newer Nov 17 port: build passed in the cloud (PROS 4.1.1,
+EZ-Template 3.2.2), lift tolerance fix and bounded defense return present.
+See `stream6/codex-ez/evidence/validation.md` for that build log, and the
+packet SUMMARY.md for the stale-zip warning.
+
+Known limits carried over: per-side scales only (no per-motor path through
+the EZ Drive object), TRACK_WIDTH_IN 11.5 is a PLACEHOLDER, MEASURE ME, EZ
+drive current behavior is library defined and unverified.
+
+Build state: NOT rebuilt here. No PROS toolchain on this VM. A clean build is
+not robot validation. No hardware claim.
+
+The PROS switch is undecided. This is a staged comparison route, not the base.
+Current stack stays VEXcode Python (claw_v19/v20/v21 in this folder).
+

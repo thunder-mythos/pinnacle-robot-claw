@@ -1,0 +1,12 @@
+Command: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\tools\cli\pros.exe c apply kernel@latest
+Working directory: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+Updating pros-mainline... Done
+Downloading kernel@4.2.3
+Extracting kernel@4.2.3
+Fetched kernel@4.2.3 from pros-mainline depot
+Adding kernel@4.2.3 to registry...Done
+The following user files have been deprecated: {'src\\main.cpp', 'include\\main.h'}. Do you want to update them? [y/N]: WARNING - pros.conductor.project:apply_template - Deprecated user files may cause weird quirks. See migration guidelines from kernel@4.2.3's release notes. - pros-cli version:3.5.6
+Applying kernel@4.2.3
+Finished applying kernel@4.2.3 to C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+
+Exit code: 0

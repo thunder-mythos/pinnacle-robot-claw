@@ -1,0 +1,6 @@
+Command: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\tools\cli\pros.exe c apply EZ-Template@4.0.0-beta.6 --force-apply
+Working directory: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+Applying EZ-Template@4.0.0-beta.6
+Finished applying EZ-Template@4.0.0-beta.6 to C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+
+Exit code: 0

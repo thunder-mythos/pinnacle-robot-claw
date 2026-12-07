@@ -1,0 +1,23 @@
+{
+  "installed": [
+    {
+      "directory": "C:\\Users\\viraa\\Viraaj\\Projects\\FLM-V2-PROS-EZ-002\\tools\\cli",
+      "source": "https://github.com/purduesigbots/pros-cli/releases/download/3.5.6/pros_cli-3.5.6-win-64bit.zip"
+    },
+    {
+      "directory": "C:\\Users\\viraa\\Viraaj\\Projects\\FLM-V2-PROS-EZ-002\\tools\\toolchain",
+      "source": "https://github.com/purduesigbots/toolchain/releases/download/14.3.1/pros-toolchain-windows-formatted.zip"
+    }
+  ],
+  "executables": {
+    "pros.exe": [
+      "C:\\Users\\viraa\\Viraaj\\Projects\\FLM-V2-PROS-EZ-002\\tools\\cli\\pros.exe"
+    ],
+    "make.exe": [
+      "C:\\Users\\viraa\\Viraaj\\Projects\\FLM-V2-PROS-EZ-002\\tools\\toolchain\\usr\\bin\\make.exe"
+    ],
+    "arm-none-eabi-g++.exe": [
+      "C:\\Users\\viraa\\Viraaj\\Projects\\FLM-V2-PROS-EZ-002\\tools\\toolchain\\usr\\bin\\arm-none-eabi-g++.exe"
+    ]
+  }
+}

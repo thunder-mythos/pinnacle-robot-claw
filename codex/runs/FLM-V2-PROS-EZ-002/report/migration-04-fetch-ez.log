@@ -1,0 +1,7 @@
+Command: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\tools\cli\pros.exe c fetch ../tools/EZ-Template@4.0.0-beta.6.zip
+Working directory: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+Extracting ../tools/EZ-Template@4.0.0-beta.6.zip
+Fetched EZ-Template@4.0.0-beta.6 from local depot
+Adding EZ-Template@4.0.0-beta.6 to registry...Done
+
+Exit code: 0

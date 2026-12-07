@@ -1,0 +1,12 @@
+work/include/robot.hpp:39:void lift_set_pct(double pct);        // velocity-only, torque untouched
+work/include/robot.hpp:40:void lift_inches(double inches);      // v17 lift_inches mirror
+work/src\mechanisms.cpp:29:void lift_set_pct(double pct) {
+work/src\mechanisms.cpp:34:void lift_inches(double inches) {
+work/src\autons.cpp:40:    lift_inches(cfg::AUTON_LIFT_INCHES);     // 3. raise the lift 1 inch
+work/src\driver_features.cpp:32:static double heading_target_deg = 0.0;
+work/src\driver_features.cpp:62:    // a hard 1s timeout. EZ's pid_turn_set ends on exit conditions,
+work/src\driver_features.cpp:66:    chassis.pid_turn_set(target, static_cast<int>(speed_pct * 127.0 / 100.0));
+work/src\driver_features.cpp:125:        lift_set_pct(lift_in * cfg::LIFT_VEL_PCT);
+work/src\driver_features.cpp:148:                    heading_target_deg = chassis.drive_imu_get();
+work/src\driver_features.cpp:151:                double err = heading_target_deg - chassis.drive_imu_get();
+work/src\driver_features.cpp:155:                    turn_pct += clampd(err * cfg::HEADING_KP,

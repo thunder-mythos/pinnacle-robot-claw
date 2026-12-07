@@ -1,0 +1,14 @@
+PASS: input/base still matches all 358 archive project files except defense return 40.0.
+PASS: All 16 EZ/EZ-Units release files are byte-identical; no stale EZ headers or OkapiLib.
+PASS: project.pros records exact EZ beta.6, kernel 4.2.3 and liblvgl 9.2.0; Makefile records EZ version.
+PASS: All 11 devices match the staged v17 map and EZ-001 port/reversal definitions.
+PASS: Normal opcontrol calls stock split arcade; no parallel driver loop or retired filter/scale symbols.
+PASS: Heading latch retained and gated false; enabling requires later implementation, no P correction.
+PASS: One persistent master percentage starts 100, clamps 10..100, steps 10, plain arrows only; native speed max.
+PASS: Startup applies curves 2.1/2.1 after SD, active brake 2.0, EZ threshold 5, X/A live curve buttons enabled.
+PASS: Snap/return use EZ PID and EZ exits; timeout is a separate guard; mechanisms poll before motion branches.
+PASS: One EZ slew instance, constants once, initialization in driver and autonomous, all-four-motor position wait retained.
+PASS: Auton is close, wait 500 ms, lift one inch and stop; selector registration retained, no extended legs.
+PASS: Team code configures/calls EZ PID; no team PID compute, integral, derivative or P heading correction.
+PASS: Real local build compiled all four team files and linked/generated nonempty cold and hot binaries.
+HARDWARE: NOT TESTED; CX-08/CX-09 and tuning remain owed.
