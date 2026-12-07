@@ -3,9 +3,9 @@ packet: FLM-V2-PROS-EZ-002
 run: 3
 model: gpt-6.1-sol
 effort: high
-status: running
-last_heading: "### Action 8 - Assemble the finished output and validation report"
-last_action: 8
+status: done
+last_heading: "### Action 10 - Publish the implementation PR and finish the run record"
+last_action: 10
 ---
 
 # Run log - FLM-V2-PROS-EZ-002
@@ -68,3 +68,15 @@ last_action: 8
 - tools: Exact tree copy; report/assemble_report.py; source review; artifact inventory
 - objective: Prepare the reviewable project and complete local acceptance proof before publication.
 - outcome: Copied built work into output after verifying the resolved deletion path; all581 files match, excluding only temporary .d cache, with bin artifacts retained. Wrote validation.md with13 raw output sections, constructor before/after, migration trace, slider/turn/slew code evidence, all tune labels and dependencies, named defense exception, no hardware claims, and owed CX-08/CX-09 plus directional tuning instructions. README and gitignore completed. The repository handback will use a separate index based on origin/main so existing Python moves and active branch remain intact. No unresolved implementation questions remain.
+
+### Action 9 - Create the packet-only repository commit
+- timestamp: 2026-12-07T17:22:16-06:00
+- tools: Separate GIT_INDEX_FILE; git read-tree/add/write-tree/commit-tree/update-ref; copy verification
+- objective: Copy the finished envelope and create the requested branch while preserving unrelated checkout changes.
+- outcome: Created branch codex/flm-v2-pros-ez-002-use-ez-as-is at b42d615d9f37e087d77a952c99276cfcdc17a03b, based on origin/main 6f623186c30854e46a16baa1f2330bdaf712cc1a. All629 staged paths are under codex/runs/FLM-V2-PROS-EZ-002; bin/.d excluded from Git. Current docs-nov11-rulings branch, user index and pre-existing Python moves unchanged. First prep attempt hit local-codepage encoding while saving whitespace output; resumed only after byte-verifying the owned copied directory. Whitespace gate then identified Windows CRLF/inherited EOFs; corrected the check to recognize CRLF and preserve inherited formatting. Authored surface passes; official vendor/raw-log whitespace retained rather than edited. Publishing code/report first, then finalizing delivery/log metadata in a separate non-rewriting commit.
+
+### Action 10 - Publish the implementation PR and finish the run record
+- timestamp: 2026-12-07T17:24:44-06:00
+- tools: git push; GitHub create_pull_request; T3 link_pull_request; local artifact checks
+- objective: Publish only the packet branch and record the reviewable result.
+- outcome: Implementation branch push passed. PR https://github.com/thunder-mythos/pinnacle-robot-claw/pull/3 is open with the exact requested title and linked to this thread; merge not attempted. T3 PR creation helper first rejected the un-checked-out branch and pushed nothing; used the named repository Git push plus connected GitHub PR creation to preserve the dirty checkout. All implementation/build proof remains valid; final documentation-only commit will publish the completed log, delivery record and handback checks. No source changes after the passing build. Hardware tests and tuning remain owed.
