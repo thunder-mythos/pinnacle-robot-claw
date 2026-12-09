@@ -1,0 +1,5 @@
+PASS: input/base: all 358 files equal original archive project, except only DEFENSE_RETURN_VEL_PCT 60.0 -> 40.0.
+PASS: work: all 358 files equal original archive project, except only DEFENSE_RETURN_VEL_PCT 60.0 -> 40.0.
+PASS: output: all 358 files equal original archive project, except only DEFENSE_RETURN_VEL_PCT 60.0 -> 40.0.
+PASS: no EZ header/library differences; no rework changes; base-to-work diff is empty.
+BLOCKED: output is the verified, unbuilt BASE, not a completed EZ-002 implementation.

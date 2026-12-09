@@ -1,0 +1,66 @@
+[
+  {
+    "path": "include/EZ-Template/tracking_wheel.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/version.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/drive/drive.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/slew.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/util.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/api.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "firmware/EZ-Template.a",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/piston.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Units/units.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/health.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/auton_selector.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/lock.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/auton.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/PID.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/sdcard.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  },
+  {
+    "path": "include/EZ-Template/display.hpp",
+    "comparison": "identical official beta.6 release bytes"
+  }
+]

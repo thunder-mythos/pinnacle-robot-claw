@@ -1,0 +1,1 @@
+PASS: output contains 581 files identical to built work tree (only temporary .d dependency cache excluded). All source/headers/firmware and bin build artifacts retained.

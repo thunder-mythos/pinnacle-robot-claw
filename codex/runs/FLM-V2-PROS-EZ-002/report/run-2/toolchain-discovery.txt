@@ -1,0 +1,44 @@
+PROS toolchain discovery, local PC, 2026-12-07T14:30:57.4524009-06:00
+pros = NOT ON PATH
+arm-none-eabi-g++ = NOT ON PATH
+make = NOT ON PATH
+VS Code extension directories:
+.0dea524a-1032-4c3c-9a35-220614624909
+.1701f7f5-c7f4-41ff-b428-4bd6010815bc
+.1f1dbc77-4fe2-480d-9389-18fd68c180fa
+.38aaf65d-6546-48a5-b6a5-b67aa24a54c7
+.72b75ea8-8aca-43b8-8116-0e06aeb6be41
+.d82fbb87-22e5-42c9-9938-7f17d444c1c9
+.d88c232b-c685-4789-a950-febd33569ec1
+.dab19885-b28a-458f-828f-a24932077072
+.f0a01ac2-09a5-4982-a187-995b64b4fab4
+.f1d6bfd3-77f9-4b66-8441-87b071793964
+ms-dotnettools.csdevkit-3.40.215-win32-x64
+ms-dotnettools.csharp-2.160.4-win32-x64
+ms-dotnettools.vscode-dotnet-runtime-3.2.0
+ms-python.debugpy-2026.6.0-win32-x64
+ms-python.python-2026.10.0-win32-x64
+ms-python.vscode-pylance-2026.3.1
+ms-python.vscode-pylance-2026.4.1
+ms-python.vscode-python-envs-1.36.0-win32-x64
+ms-python.vscode-python-envs-1.40.0-win32-x64
+ms-python.vscode-python-envs-1.44.0-win32-x64
+openai.chatgpt-26.1120.50957-win32-x64
+openai.codex-audio-26.1120.50957
+vexrobotics.vexcode-0.8.2026020401
+vexrobotics.vexfeedback-0.2.9
+Recursive exact tool filename scan: C:/Users/viraa/.vscode
+rg exit code: 1
+(no matching files)
+Recursive exact tool filename scan: C:/Program Files
+rg exit code: 2
+(no matching files)
+Recursive exact tool filename scan: C:/Program Files (x86)
+rg exit code: 1
+(no matching files)
+Recursive exact tool filename scan: C:\Users\viraa\AppData\Roaming
+rg exit code: 1
+(no matching files)
+Recursive exact tool filename scan: C:\Users\viraa\AppData\Local
+rg exit code: 1
+(no matching files)

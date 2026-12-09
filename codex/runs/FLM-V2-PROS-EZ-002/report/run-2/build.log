@@ -1,0 +1,13 @@
+Command: make
+Working directory: 
+C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+Result: no make executable; no compilation occurred.
+& : The term 'make' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:5 char:24
++ $buildOutput = try { & make 2>&1 | Out-String } catch { $_ | Out-Stri ...
++                        ~~~~
+    + CategoryInfo          : ObjectNotFound: (make:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+

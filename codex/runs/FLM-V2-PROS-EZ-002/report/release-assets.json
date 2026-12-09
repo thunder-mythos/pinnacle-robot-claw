@@ -1,0 +1,55 @@
+{
+  "purduesigbots/pros-cli": {
+    "tag": "3.5.6",
+    "url": "https://github.com/purduesigbots/pros-cli/releases/tag/3.5.6",
+    "assets": [
+      {
+        "name": "pros_cli-3.5.6-lin-64bit.zip",
+        "size": 45323158,
+        "browser_download_url": "https://github.com/purduesigbots/pros-cli/releases/download/3.5.6/pros_cli-3.5.6-lin-64bit.zip"
+      },
+      {
+        "name": "pros_cli-3.5.6-macos-64bit.zip",
+        "size": 52706328,
+        "browser_download_url": "https://github.com/purduesigbots/pros-cli/releases/download/3.5.6/pros_cli-3.5.6-macos-64bit.zip"
+      },
+      {
+        "name": "pros_cli-3.5.6-macos-arm64bit.zip",
+        "size": 52706328,
+        "browser_download_url": "https://github.com/purduesigbots/pros-cli/releases/download/3.5.6/pros_cli-3.5.6-macos-arm64bit.zip"
+      },
+      {
+        "name": "pros_cli-3.5.6-win-64bit.zip",
+        "size": 25102773,
+        "browser_download_url": "https://github.com/purduesigbots/pros-cli/releases/download/3.5.6/pros_cli-3.5.6-win-64bit.zip"
+      }
+    ]
+  },
+  "purduesigbots/toolchain": {
+    "tag": "14.3.1",
+    "url": "https://github.com/purduesigbots/toolchain/releases/tag/14.3.1",
+    "assets": [
+      {
+        "name": "pros-toolchain-windows-formatted.zip",
+        "size": 315767182,
+        "browser_download_url": "https://github.com/purduesigbots/toolchain/releases/download/14.3.1/pros-toolchain-windows-formatted.zip"
+      }
+    ]
+  },
+  "EZ-Robotics/EZ-Template": {
+    "tag": "v4.0.0-beta.6",
+    "url": "https://github.com/EZ-Robotics/EZ-Template/releases/tag/v4.0.0-beta.6",
+    "assets": [
+      {
+        "name": "EZ-Template-Example-Project.zip",
+        "size": 10418096,
+        "browser_download_url": "https://github.com/EZ-Robotics/EZ-Template/releases/download/v4.0.0-beta.6/EZ-Template-Example-Project.zip"
+      },
+      {
+        "name": "EZ-Template@4.0.0-beta.6.zip",
+        "size": 13855541,
+        "browser_download_url": "https://github.com/EZ-Robotics/EZ-Template/releases/download/v4.0.0-beta.6/EZ-Template%404.0.0-beta.6.zip"
+      }
+    ]
+  }
+}

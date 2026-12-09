@@ -1,0 +1,34 @@
+Supplementary upstream inspection: exact v3.2.2 tag, not latest.
+Local archive contains headers and EZ-Template.a, but no EZ implementation .cpp.
+include/EZ-Template/slew.hpp: exact bytes equal upstream v3.2.2 = True
+include/EZ-Template/drive/drive.hpp: exact bytes equal upstream v3.2.2 = True
+
+https://raw.githubusercontent.com/EZ-Robotics/EZ-Template/v3.2.2/src/main.cpp
+49:   chassis.opcontrol_drive_activebrake_set(0.0);   // Sets the active brake kP. We recommend ~2.  0 will disable.
+50:   chassis.opcontrol_curve_default_set(0.0, 0.0);  // Defaults for curve. If using tank, only the first parameter is used. (Comment this line out if you have an SD card!)
+
+https://raw.githubusercontent.com/EZ-Robotics/EZ-Template/v3.2.2/src/EZ-Template/drive/user_input.cpp
+276:   l_out *= (opcontrol_speed_max / 127.0);
+277:   r_out *= (opcontrol_speed_max / 127.0);
+286: void Drive::opcontrol_speed_max_set(int speed) { opcontrol_speed_max = (double)speed; }
+312: void Drive::opcontrol_arcade_standard(e_type stick_type) {
+323:     fwd_stick = opcontrol_curve_left(clipped_joystick(master.get_analog(pros::E_CONTROLLER_ANALOG_LEFT_Y)));
+324:     turn_stick = opcontrol_curve_right(clipped_joystick(master.get_analog(pros::E_CONTROLLER_ANALOG_RIGHT_X)));
+327:     fwd_stick = opcontrol_curve_left(clipped_joystick(master.get_analog(pros::E_CONTROLLER_ANALOG_LEFT_Y)));
+328:     turn_stick = opcontrol_curve_right(clipped_joystick(master.get_analog(pros::E_CONTROLLER_ANALOG_LEFT_X)));
+332:   opcontrol_joystick_threshold_iterate(fwd_stick + turn_stick, fwd_stick - turn_stick);
+356:   opcontrol_joystick_threshold_iterate(fwd_stick + turn_stick, fwd_stick - turn_stick);
+Case-insensitive slew occurrences in entire user_input.cpp: 0
+
+https://raw.githubusercontent.com/EZ-Robotics/EZ-Template/v3.2.2/src/EZ-Template/slew.cpp
+35:   sign = util::sgn(target - current);
+36:   x_intercept = current + ((constants.distance_to_travel * sign));
+37:   y_intercept = max_speed * sign;
+38:   slope = ((sign * constants.min_speed) - y_intercept) / (x_intercept - 0 - current);  // y2-y1 / x2-x1
+46:     error = x_intercept - current;
+49:     if (util::sgn(error) != sign)
+50:       is_enabled = false;
+54:       last_output = ((slope * error) + y_intercept) * sign;
+57:     last_output = max_speed;
+
+No EZ source or firmware changed. Upstream evidence supplements staged headers; it is not a disassembly or runtime verification of the shipped binary.

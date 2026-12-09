@@ -1,0 +1,12 @@
+{
+  "branch": "codex/flm-v2-pros-ez-002-use-ez-as-is",
+  "head": "b42d615d9f37e087d77a952c99276cfcdc17a03b",
+  "base": "6f623186c30854e46a16baa1f2330bdaf712cc1a",
+  "destination": "C:\\Users\\viraa\\Viraaj\\Corvin\\pinnacle-robot-claw\\codex\\runs\\FLM-V2-PROS-EZ-002",
+  "active_branch_preserved": "docs-nov11-rulings",
+  "staged_paths": 629,
+  "preexisting_status_unchanged": true,
+  "user_index_unchanged": true,
+  "authored_whitespace_check": "passed",
+  "full_whitespace_check": "vendor/raw-log findings retained"
+}

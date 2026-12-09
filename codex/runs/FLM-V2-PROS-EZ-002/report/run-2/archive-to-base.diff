@@ -1,0 +1,11 @@
+--- archive/include/config.hpp
++++ input/base/include/config.hpp
+@@ -123,7 +123,7 @@
+ // ------------------------------------------------------------------
+ constexpr double DEFENSE_SPIN_VEL_PCT = 90.0;
+ constexpr double DEFENSE_SPIN_DIR = 1.0;
+-constexpr double DEFENSE_RETURN_VEL_PCT = 60.0;  // v17 value; see flag
++constexpr double DEFENSE_RETURN_VEL_PCT = 40.0;  // v17 value; see flag
+ 
+ // ------------------------------------------------------------------
+ // Lift and geometry: claw_v17.py lines 44-51. UNTESTED.

@@ -1,0 +1,22 @@
+work/include/robot.hpp:34:void team_opcontrol_loop();
+work/include/config.hpp:53:constexpr double TURN_RATIO = 0.6;            // turn = 60% of mode drive value
+work/include/config.hpp:63:constexpr double DRIVE_SCALE_L1 = 1.00;  // UNTESTED as a scale
+work/include/config.hpp:64:constexpr double DRIVE_SCALE_L2 = 1.00;  // UNTESTED as a scale
+work/include/config.hpp:65:constexpr double DRIVE_SCALE_R1 = 0.80;  // UNTESTED as a scale
+work/include/config.hpp:66:constexpr double DRIVE_SCALE_R2 = 0.80;  // UNTESTED as a scale
+work/include/config.hpp:74:constexpr double HEADING_KP = 1.0;
+work/include/config.hpp:80:// DEADBAND feeds both maps. SMOOTH_TAU is 0 in v17 (passthrough); the
+work/include/config.hpp:88:constexpr double DEADBAND = 0.05;
+work/src\main.cpp:93:    team_opcontrol_loop();
+work/src\driver_features.cpp:39:static double smooth_step(double prev, double target, double dt_s) {
+work/src\driver_features.cpp:54:    int left_rpm = static_cast<int>(left_pct / 100.0 * cfg::DRIVE_MAX_RPM * cfg::DRIVE_SCALE_L1);
+work/src\driver_features.cpp:55:    int right_rpm = static_cast<int>(right_pct / 100.0 * cfg::DRIVE_MAX_RPM * cfg::DRIVE_SCALE_R1);
+work/src\driver_features.cpp:98:void team_opcontrol_loop() {
+work/src\driver_features.cpp:134:            smooth_throttle = smooth_step(smooth_throttle, raw_throttle, cfg::DRIVER_LOOP_MS / 1000.0);
+work/src\driver_features.cpp:135:            smooth_turn = smooth_step(smooth_turn, raw_turn, cfg::DRIVER_LOOP_MS / 1000.0);
+work/src\driver_features.cpp:140:            if (std::fabs(throttle) < cfg::DEADBAND) throttle = 0.0;
+work/src\driver_features.cpp:141:            if (std::fabs(turn) < cfg::DEADBAND) turn = 0.0;
+work/src\driver_features.cpp:143:            double turn_pct = turn * mode_pct * cfg::TURN_RATIO;
+work/src\driver_features.cpp:155:                    turn_pct += clampd(err * cfg::HEADING_KP,
+work/src\driver_features.cpp:164:            turn_pct = clampd(turn_pct, -mode_pct * cfg::TURN_RATIO,
+work/src\driver_features.cpp:165:                             mode_pct * cfg::TURN_RATIO) * cfg::DRIVE_SIGN;

@@ -1,0 +1,4 @@
+PASS: 358 project files checked; no extras. Sole archive-to-base difference:
+- constexpr double DEFENSE_RETURN_VEL_PCT = 60.0;  // v17 value; see flag
++ constexpr double DEFENSE_RETURN_VEL_PCT = 40.0;  // v17 value; see flag
+Archive evidence/ is outside the ez-template/ project tree.

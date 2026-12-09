@@ -1,0 +1,1 @@
+PASS: input/base and work each match all 358 archive project files except the authorized defense return line. No restaging needed; resume verified.

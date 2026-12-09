@@ -1,0 +1,3550 @@
+codex/runs/FLM-V2-PROS-EZ-002/output/common.mk:289: trailing whitespace.
++@# 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/autons.hpp:16: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/fsdrv/lv_fs_arduino_esp_littlefs.cpp:201: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/lz4/lz4.h:877: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/config.h:15: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg.h:1065: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg.h:2182: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_capi.h:2508: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_lottie.h:17: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_lottie.h:42: trailing whitespace.
++    * @brief Specifies a segment by marker. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_lottie.h:43: trailing whitespace.
++    * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_lottie.h:44: trailing whitespace.
++    * Markers are used to control animation playback by specifying start and end points, 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_lottie.h:46: trailing whitespace.
++    * Generally, markers are designated at the design level, 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_lottie.h:67: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_lottie.h:72: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_lottie.h:79: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_lottie.h:84: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/thorvg_lottie.h:100: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgAccessor.cpp:91: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgAnimation.cpp:132: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgAnimation.h:54: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgArray.h:209: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgBinaryDesc.h:106: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgCanvas.cpp:99: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgCanvas.h:165: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgCapi.cpp:871: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgCommon.h:96: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgCompressor.cpp:481: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgCompressor.h:41: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgFill.cpp:256: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgFill.h:118: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgFrameModule.h:68: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgGlCanvas.cpp:96: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgInitializer.cpp:185: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgInlist.h:117: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgIteratorAccessor.h:49: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLoadModule.h:113: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLoader.cpp:441: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLoader.h:46: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLock.h:77: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieAnimation.cpp:67: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieAnimation.cpp:98: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieBuilder.cpp:484: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieBuilder.cpp:540: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieBuilder.cpp:621: trailing whitespace.
++        
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieBuilder.cpp:648: trailing whitespace.
++                p += glyph->len; 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieBuilder.cpp:1378: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieBuilder.h:54: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieExpressions.cpp:1298: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieExpressions.h:171: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieInterpolator.cpp:146: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieInterpolator.h:51: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieLoader.cpp:394: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieLoader.cpp:407: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieLoader.h:86: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieModel.cpp:417: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieModel.cpp:424: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieModel.h:180: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieModel.h:352: trailing whitespace.
++struct LottieSolid : LottieObject 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieModel.h:685: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieParser.cpp:998: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieParser.cpp:1000: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieParser.cpp:1007: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieParser.cpp:1150: trailing whitespace.
++        //else if (KEY_AS("p")) TVGLOG("LOTTIE", "Text Follow Path (p) is not supported"); 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieParser.cpp:1405: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieParser.h:124: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieParserHandler.cpp:241: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieParserHandler.h:134: trailing whitespace.
++    { 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieParserHandler.h:206: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgLottieProperty.h:935: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgMath.cpp:108: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgMath.h:228: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgPaint.cpp:482: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgPaint.h:152: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgPicture.cpp:140: trailing whitespace.
++    this->h = loader->h;    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgPicture.cpp:238: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgPicture.h:250: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgRawLoader.cpp:88: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgRawLoader.h:46: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgRender.cpp:100: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgRender.h:356: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSaveModule.h:49: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSaver.cpp:209: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgScene.cpp:87: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgScene.h:235: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgShape.cpp:411: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgShape.h:102: trailing whitespace.
++    {     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgShape.h:105: trailing whitespace.
++               It must do intermediate composition with that opacity value. */ 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgShape.h:407: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgStr.cpp:248: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgStr.h:43: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgCssStyle.cpp:271: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgCssStyle.h:40: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgLoader.cpp:3917: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgLoader.h:74: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgLoaderCommon.h:577: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgPath.cpp:577: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgPath.h:36: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgSceneBuilder.cpp:888: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgSceneBuilder.h:36: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgUtil.cpp:76: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSvgUtil.h:36: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwCanvas.cpp:118: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwCommon.h:593: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwFill.cpp:790: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwImage.cpp:164: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwMath.cpp:329: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwMemPool.cpp:135: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRaster.cpp:380: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRaster.cpp:722: trailing whitespace.
++    for (uint32_t i = 0; i < image->rle->size; ++i, ++span) {        
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRaster.cpp:1967: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRasterAvx.h:214: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRasterC.h:169: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRasterNeon.h:31: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRasterNeon.h:184: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRasterTexmap.h:1214: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRenderer.cpp:859: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRenderer.h:91: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwRle.cpp:1134: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwShape.cpp:79: trailing whitespace.
++    outline.types.push(SW_CURVE_TYPE_CUBIC);    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwShape.cpp:675: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgSwStroke.cpp:913: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgTaskScheduler.cpp:235: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgTaskScheduler.h:117: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgText.cpp:115: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgText.h:189: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgWgCanvas.cpp:89: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgXmlParser.cpp:595: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/thorvg/tvgXmlParser.h:64: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/libs/tjpgd/tjpgdcnf.h:33: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:4: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:21: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:25: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:27: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:30: trailing whitespace.
++ * pressed. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:31: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:32: trailing whitespace.
++ * LLEMU is a emulation of the UART-based LCD screens that were available with 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:72: trailing whitespace.
++ * \ingroup c-llemu 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:82: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:83: trailing whitespace.
++ * @brief Represents how to align the text in the LCD 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:99: trailing whitespace.
++ * \ingroup c-llemu 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:105: trailing whitespace.
++ * \ingroup c-llemu 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:117: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:135: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:139: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:142: trailing whitespace.
++ *     pros::c::lcd_print("LLEMU!");	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:164: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:168: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:193: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:197: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:221: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:225: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:244: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:248: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:270: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:274: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:298: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:302: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:305: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:309: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:333: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:337: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:340: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:344: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:368: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:372: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:375: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:379: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:406: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.h:412: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:3: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:5: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:22: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:26: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:28: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:31: trailing whitespace.
++ * pressed. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:32: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:33: trailing whitespace.
++ * LLEMU is a emulation of the UART-based LCD screens that were available with 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:44: trailing whitespace.
++#include "liblvgl/llemu.h"  
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:49: trailing whitespace.
++ * \ingroup cpp-llemu 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:54: trailing whitespace.
++ * \ingroup cpp-llemu 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:64: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:78: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:80: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:98: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:102: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:105: trailing whitespace.
++ *     pros::lcd::print("LLEMU!");	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:127: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:131: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:154: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:158: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:177: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:181: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:203: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:207: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:226: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:230: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:233: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:237: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:254: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:255: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:259: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:262: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:266: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:283: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:287: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:290: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:294: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:304: trailing whitespace.
++ * Sets the alignment to use for subsequent calls that print text to a line. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:305: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:311: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:342: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:350: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:354: trailing whitespace.
++ *     pros::lcd::print(0, "%d %d %d", 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/liblvgl/llemu.hpp:359: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:211: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:249: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:277: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:278: trailing whitespace.
++	 * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:294: trailing whitespace.
++	 * \return A vector containing the commanded motor velocity/velocities from +-100, 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:312: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:313: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:331: trailing whitespace.
++	 */	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:341: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:352: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:355: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:357: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:358: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:370: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:371: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:383: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:386: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:388: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:389: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:405: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:406: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:421: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:424: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:426: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:442: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:454: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:457: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:472: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:484: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:487: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:501: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:502: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:513: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:516: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:518: trailing whitespace.
++	 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:531: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:532: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:543: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:546: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:548: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:565: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:566: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:578: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:581: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:583: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:588: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:600: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:601: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:616: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:617: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:631: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:632: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:647: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:648: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:662: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:663: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:678: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:679: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:694: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:695: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:711: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:712: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:728: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:729: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:744: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:745: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:767: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:768: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:783: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:784: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:801: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:802: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:819: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:820: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:835: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:836: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:851: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:852: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:867: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:868: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:883: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:884: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:909: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:910: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:928: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:929: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:944: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:945: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:960: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:961: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:972: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:977: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:992: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1008: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1009: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1029: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1030: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1049: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1050: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1071: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1072: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1095: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1096: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1115: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1116: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1138: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1139: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1155: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/abstract_motor.hpp:1156: trailing whitespace.
++     * \param index Optional parameter. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:15: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:89: trailing whitespace.
++typedef enum adi_potentiometer_type_e { 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:166: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:170: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:192: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:196: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:219: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:223: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:249: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:253: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:275: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:277: trailing whitespace.
++ * calibrate function’s 1ms sample rate. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:287: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:291: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:318: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:322: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:352: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:356: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:391: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:395: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:424: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:428: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:460: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:464: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:495: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:499: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:526: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:530: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:554: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:558: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:580: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:584: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:608: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:612: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:645: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:650: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:681: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:686: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:715: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:720: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:743: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:748: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:782: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:787: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:817: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:822: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:848: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:853: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:891: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:896: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:930: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:935: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:961: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:966: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:973: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:979: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1000: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1005: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1012: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1018: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1046: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1050: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1064: trailing whitespace.
++ * Initializes a potentiometer on the given port. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1078: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1083: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1111: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1115: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1150: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1154: trailing whitespace.
++ * 	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1181: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1185: trailing whitespace.
++ * 	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1193: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1216: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1220: trailing whitespace.
++ * 	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1248: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1252: trailing whitespace.
++ * 	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1281: trailing whitespace.
++ * 	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1285: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1313: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1317: trailing whitespace.
++ * 	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1325: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/adi.h:1337: trailing whitespace.
++ * These functions provide ease of use definitions for the ADI functions. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:20: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:64: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:87: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:94: trailing whitespace.
++    * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:96: trailing whitespace.
++    * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:112: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:186: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:187: trailing whitespace.
++ * void task_fn(void* param) { 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:201: trailing whitespace.
++ *       // honestly this is a bad example because you should never 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:208: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:217: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:252: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:294: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:323: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:351: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:406: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:432: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:492: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:514: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:545: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:582: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:671: trailing whitespace.
++ * The easiest way to acheive this is to NOT call this function directly, 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:680: trailing whitespace.
++ * This priority value, when used with __attribute__((constructor( ))), is 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:717: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:778: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/apix.h:802: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/colors.h:20: trailing whitespace.
++ * \note These functions can be used for dynamic device instantiation. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/colors.h:46: trailing whitespace.
++ * Contains common colors, all members are self descriptive. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/colors.hpp:36: trailing whitespace.
++ * Contains common colors, all members are self descriptive. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.h:32: trailing whitespace.
++ * \note These functions can be used for dynamic device instantiation. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:28: trailing whitespace.
++ * \note These functions can be used for dynamic device instantiation. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:61: space before tab in indent.
++  	/**
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:75: space before tab in indent.
++  	explicit Device(const std::uint8_t port);
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:76: trailing whitespace.
++  
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:83: space before tab in indent.
++ 	 * \code
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:84: space before tab in indent.
++ 	 * void opcontrol() {
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:86: space before tab in indent.
++ 	 *   while (true) {
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:88: space before tab in indent.
++ 	 *     printf("device plugged type: {port: %d}\n", device.get_port());
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:89: space before tab in indent.
++ 	 *     delay(20);
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:90: space before tab in indent.
++ 	 *   }
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:91: space before tab in indent.
++ 	 * }
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:92: space before tab in indent.
++ 	 * \endcode
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:98: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:102: space before tab in indent.
++ 	 * \code
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:116: space before tab in indent.
++  	/**
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:118: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:122: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:126: space before tab in indent.
++ 	 * \code
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:131: trailing whitespace.
++	 *   while (true) { 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:137: space before tab in indent.
++ 	 * \endcode
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:144: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:148: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:150: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:154: space before tab in indent.
++ 	 * \code
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:158: trailing whitespace.
++	 *   while (true) { 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:164: space before tab in indent.
++ 	 * \endcode
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:170: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:172: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:176: space before tab in indent.
++ 	 * \code
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:180: space before tab in indent.
++ 	 * \endcode
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:190: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:193: trailing whitespace.
++	Device(const std::uint8_t port, const enum DeviceType deviceType) : 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:194: trailing whitespace.
++								_port(port), 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/device.hpp:200: trailing whitespace.
++	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/distance.h:15: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/distance.h:51: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/distance.h:55: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/distance.h:81: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/distance.h:85: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/distance.h:111: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/distance.h:115: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/distance.h:137: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/distance.h:141: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:15: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:71: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:74: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:77: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:102: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:105: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:108: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:134: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:137: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:140: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:169: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:172: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:175: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:209: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:212: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:215: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:246: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:249: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:252: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:285: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:291: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:329: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:332: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:335: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:339: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:368: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:371: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:374: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:377: trailing whitespace.
++ *     printf(“Sensor Value: %dn”, 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:378: trailing whitespace.
++ *       ext_adi_digital_read(ADI_EXPANDER_PORT, DIGITAL_SENSOR_PORT)); 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:410: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:413: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:416: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:450: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:453: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:456: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:462: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:487: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:490: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:493: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:520: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:523: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:526: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:551: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:554: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:557: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:560: trailing whitespace.
++ *     MOTOR_PORT, 127); // Go full speed forward 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:563: trailing whitespace.
++ *   delay(1000); 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:586: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:589: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:592: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:626: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:629: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:630: trailing whitespace.
++ * #define ADI_EXPANDER_PORT 20 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:632: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:635: trailing whitespace.
++ *     PORT_TOP, PORT_BOTTOM, false); 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:667: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:670: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:674: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:703: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:706: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:710: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:734: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:737: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:741: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:776: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:779: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:783: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:816: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:819: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:823: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:850: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:853: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:857: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:898: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:901: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:905: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:942: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:945: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:949: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:976: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:979: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:983: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:990: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:996: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1018: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1021: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1025: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1032: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1038: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1054: trailing whitespace.
++ * Initializes a potentiometer on the given port. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1069: trailing whitespace.
++ext_adi_potentiometer_t ext_adi_potentiometer_init(uint8_t smart_port, uint8_t adi_port, adi_potentiometer_type_e_t potentiometer_type); 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1098: trailing whitespace.
++ * Initializes a led on the given port. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1105: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1113: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1118: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1124: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1148: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1153: trailing whitespace.
++ *  
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1159: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1164: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1187: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1192: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1198: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1223: trailing whitespace.
++ *  
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1228: trailing whitespace.
++ *  
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1234: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1260: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1265: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1271: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1296: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1301: trailing whitespace.
++ *  
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1307: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/ext_adi.h:1312: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:15: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:29: trailing whitespace.
++#endif 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:93: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:99: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:132: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:141: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:167: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:173: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:194: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:198: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:201: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:231: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:238: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:261: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:266: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:291: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:295: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:353: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:382: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:385: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:405: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:414: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:417: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:450: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:479: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:482: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:511: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:514: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:543: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:546: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:578: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:610: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:662: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:668: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:673: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:693: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:699: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:704: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:724: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:730: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:735: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:767: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:787: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:793: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:798: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:818: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:824: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:829: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:849: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:855: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/gps.h:860: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/imu.hpp:196: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/imu.hpp:200: space before tab in indent.
++ 	 * \code
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/imu.hpp:204: space before tab in indent.
++ 	 * \endcode
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:15: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:62: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:80: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:151: trailing whitespace.
++	 * \return PROS_ERR if port is not a link, and the successfully transmitted 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:153: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:161: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:182: trailing whitespace.
++	 * \return PROS_ERR if port is not a link, and the successfully received 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:213: trailing whitespace.
++	 * \return PROS_ERR if port is not a link, and the successfully transmitted 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:244: trailing whitespace.
++	 * \return PROS_ERR if port is not a link, and the successfully received 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:268: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/link.hpp:278: trailing whitespace.
++  
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:4: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:46: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:48: trailing whitespace.
++ * \ingroup cpp-llemu 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:70: trailing whitespace.
++    /* 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:71: trailing whitespace.
++     * These weak symbols allow the example main.cpp in to compile even when 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:72: trailing whitespace.
++     * the liblvgl template is missing from the project. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:73: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:83: trailing whitespace.
++    // TODO: Text_Align is defined in liblvgl so this ain't going to compile for now. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:89: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:92: trailing whitespace.
++     * @{ 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:94: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:96: trailing whitespace.
++     * Note: This template resides in this file since the 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:116: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/llemu.hpp:120: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/misc.hpp:572: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/misc.hpp:575: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:15: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:53: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:55: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:68: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:83: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:93: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:96: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:99: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:101: trailing whitespace.
++ * \code 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:120: trailing whitespace.
++ * \note A negative port number will negate the target position 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:121: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:136: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:149: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:173: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:188: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:197: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:217: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:231: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:247: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:252: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:263: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:281: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:295: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:311: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:322: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:338: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:349: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:372: trailing whitespace.
++ * \note A negative port negates the return value 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:373: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:384: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:411: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:428: trailing whitespace.
++ * \note A negative port number negates the return value. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:429: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:440: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:471: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:498: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:525: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:595: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:615: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:660: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:678: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:693: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:712: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:723: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:750: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:778: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:805: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:832: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:881: trailing whitespace.
++	E_MOTOR_ENCODER_COUNTS = 2,     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:965: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:980: trailing whitespace.
++	/// A constant used for filtering the profile acceleration         
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:992: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1030: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1032: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1044: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1068: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1081: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1107: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1133: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1189: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1215: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1243: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1269: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1309: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/motors.h:1336: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:15: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:57: trailing whitespace.
++	ERROR = PROS_ERR 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:117: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:121: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:147: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:151: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:177: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:181: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:207: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:211: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:236: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:240: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:262: trailing whitespace.
++ * \return LED pwm value that ranges from 0 to 100 if the operation was 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:264: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:268: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:291: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:295: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:321: trailing whitespace.
++ * \return raw rgb value if the operation was successful or an optical_raw_s_t 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:323: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:327: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:357: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:361: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:384: trailing whitespace.
++ * \return gesture value if the operation was successful or an optical_gesture_s_t 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:386: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:390: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:421: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:425: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:448: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:452: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:465: trailing whitespace.
++ * minimum time being 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.h:474: trailing whitespace.
++ * \return Integration time in milliseconds if the operation is successful 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.hpp:64: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.hpp:68: space before tab in indent.
++ 	 * \code
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.hpp:72: space before tab in indent.
++ 	 * \endcode
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.hpp:279: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/optical.hpp:423: space before tab in indent.
++ 	 *
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:15: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:43: trailing whitespace.
++ * Reset Rotation Sensor 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:57: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:61: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:64: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:92: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:96: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:115: trailing whitespace.
++ * \param position 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:119: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:123: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:126: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:150: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:154: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:157: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:180: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:184: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:207: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:211: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:224: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:234: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:238: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:251: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:261: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:264: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:268: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:272: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:296: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:300: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:304: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:327: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:330: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:334: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:339: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:352: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:360: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:363: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:367: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.h:371: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.hpp:182: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.hpp:186: space before tab in indent.
++ 	 * \code
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rotation.hpp:190: space before tab in indent.
++ 	 * \endcode
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:17: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:20: trailing whitespace.
++ */	
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:35: trailing whitespace.
++/// \addtogroup c-rtos 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:38: trailing whitespace.
++/// \name Macros 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:43: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:60: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:67: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:76: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:77: trailing whitespace.
++ * This equates to 512 words, or 2,048 bytes. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:103: trailing whitespace.
++ * A pointer to a task's function. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:104: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:178: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:180: trailing whitespace.
++ * resource from being accessed by multiple tasks at the same time. A mutex can 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:189: trailing whitespace.
++ * The task handle of the currently running task. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:211: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:227: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:229: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:269: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:276: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:296: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:303: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:323: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:338: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:342: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:345: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:359: trailing whitespace.
++ * Delays the current task until a specified time.  This function can be used 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:370: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:391: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:398: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:419: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:425: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:442: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:449: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:464: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:469: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:478: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:481: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:500: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:509: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:511: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:516: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:519: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:521: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:525: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:531: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:543: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:550: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:567: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:574: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:593: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:600: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:616: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:626: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:642: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:651: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:666: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:669: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:672: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:674: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:682: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:714: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:722: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:729: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:733: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:735: trailing whitespace.
++ *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:740: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:763: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:772: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:796: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:804: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:809: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:813: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:833: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:841: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:846: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:859: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:863: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:865: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:872: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:876: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:888: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:890: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:894: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:897: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:922: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:930: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:935: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:948: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:952: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:954: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:961: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:965: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:977: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:979: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:983: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:986: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1006: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1014: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1019: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1032: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1036: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1038: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1045: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1049: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1061: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1063: trailing whitespace.
++ *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1067: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1070: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1082: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1086: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1111: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1138: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.h:1163: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:17: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:70: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:77: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:103: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:110: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:136: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:143: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:173: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:180: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:209: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:212: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:218: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:254: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:275: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:282: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:285: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:294: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:296: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:302: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:316: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:322: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:325: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:338: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:345: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:348: trailing whitespace.
++	 *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:359: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:366: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:369: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:385: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:392: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:395: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:406: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:413: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:416: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:425: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:430: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:439: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:442: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:461: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:470: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:472: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:475: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:480: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:486: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:495: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:502: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:513: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:520: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:523: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:540: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:549: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:552: trailing whitespace.
++	 *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:571: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:579: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:611: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:616: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:621: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:628: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:631: trailing whitespace.
++     *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:633: trailing whitespace.
++     *   
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:638: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:661: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:670: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:697: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:702: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:725: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:749: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:769: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:776: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:803: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:811: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:813: trailing whitespace.
++	 *     // If you see this comment in the DOCS, ping @pros in VTOW. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:814: trailing whitespace.
++	 *     // If you are the first person to do so, you will receive a free PROS 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:852: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:860: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:865: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:878: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:882: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:884: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:891: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:895: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:907: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:909: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:913: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:916: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:940: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:948: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:953: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:966: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:970: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:972: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:979: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:983: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:995: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:997: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1001: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1004: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1022: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1030: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1035: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1048: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1052: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1054: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1061: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1065: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1077: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1079: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1083: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1086: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1108: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1116: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1121: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1134: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1138: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1140: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1147: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1151: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1163: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1165: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1169: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1172: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1190: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1198: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1203: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1216: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1220: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1222: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1229: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1233: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1245: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1247: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1251: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1254: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1271: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1273: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1299: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1328: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1335: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1338: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1386: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1394: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1399: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1412: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1416: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1418: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1425: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1429: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1441: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1443: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1447: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1450: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1474: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1482: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1487: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1500: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1504: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1506: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1513: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1517: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1529: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1531: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1535: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1538: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1556: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1564: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1569: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1582: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1586: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1588: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1595: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1599: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1611: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1613: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1617: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1620: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1642: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1650: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1655: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1668: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1672: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1674: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1681: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1685: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1697: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1699: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1703: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1706: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1724: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1732: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1737: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1750: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1754: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1756: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1763: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1767: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1779: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1781: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1785: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1788: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1805: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1807: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1833: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1862: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1869: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1872: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1942: trailing whitespace.
++	 * // three seperate variables which could not be protected in a single 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1949: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1951: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1955: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1957: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1959: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1961: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1963: trailing whitespace.
++	 *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1967: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1970: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1972: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1974: trailing whitespace.
++     *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1978: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1981: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:1985: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2000: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2004: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2008: trailing whitespace.
++	 *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2015: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2038: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2042: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2047: trailing whitespace.
++	 *     
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2054: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2069: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2073: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2077: trailing whitespace.
++	 * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/rtos.hpp:2080: trailing whitespace.
++	 *      
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.h:687: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:14: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:61: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:68: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:69: trailing whitespace.
++     * \return Returns 1 if the mutex was successfully returned, or PROS_ERR if 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:71: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:77: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:92: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:98: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:99: trailing whitespace.
++     * \return Returns 1 if the mutex was successfully returned, or PROS_ERR if 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:101: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:108: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:127: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:130: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:133: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:140: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:159: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:161: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:164: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:171: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:188: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:189: trailing whitespace.
++     * \return The current pen color in the form of a value from the enum 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:190: trailing whitespace.
++     * defined in colors.h, or PROS_ERR if there was an error taking or 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:192: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:217: trailing whitespace.
++     *  defined in colors.h, or PROS_ERR if there was an error taking or 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:219: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:242: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:243: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:245: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:271: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:274: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:302: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:303: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:305: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:318: trailing whitespace.
++     * Copy a screen region (designated by a rectangle) from an off-screen buffer 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:332: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:335: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:357: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:358: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:360: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:383: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:384: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:386: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:413: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:414: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:416: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:437: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:438: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:440: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:463: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:464: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:466: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:486: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:487: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:489: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:511: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:512: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:514: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:535: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:536: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:538: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:559: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:560: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:562: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:586: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:587: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:589: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:611: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:613: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:620: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:642: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:649: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:652: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:654: trailing whitespace.
++     * This will be released by default if no action was taken. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:655: trailing whitespace.
++     * If an error occured, the screen_touch_status_s_t will have its 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:657: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:678: trailing whitespace.
++    
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:685: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:688: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:689: trailing whitespace.
++     * \return 1 if there were no errors, or PROS_ERR if an error occured 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/screen.hpp:691: trailing whitespace.
++     * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/serial.h:15: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/serial.h:60: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/serial.h:61: trailing whitespace.
++ * \b Example: 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/serial.h:86: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/serial.h:123: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/serial.h:192: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/serial.h:222: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/serial.h:254: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/serial.h:294: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:16: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:165: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:248: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:254: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:281: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:285: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:319: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:324: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:357: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:363: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:378: trailing whitespace.
++ * Gets the exposure parameter of the Vision Sensor. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:390: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:394: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:416: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:420: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:443: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:448: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:464: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:469: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:503: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:508: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:550: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:556: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:597: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:604: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:629: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:634: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:657: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:662: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:688: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:692: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:701: trailing whitespace.
++ * Sets the exposure parameter of the Vision Sensor. 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:715: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:719: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:743: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:747: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:770: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:775: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:802: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:806: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:829: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/include/pros/vision.h:833: trailing whitespace.
++ * 
+codex/runs/FLM-V2-PROS-EZ-002/output/src/autons.cpp:30: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/report/archive-to-base.diff:9: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:3: trailing whitespace.
++Creating cold package with EZ-Template,libc,liblvgl,libm,libpros [OK]
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:4: trailing whitespace.
++Stripping cold package  [DONE]
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:5: trailing whitespace.
++Section sizes:
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:6: trailing whitespace.
++   text	   data	    bss	  total	    hex	filename
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:7: trailing whitespace.
++2.25MB  4.84KB  57.25MB  59.50MB 3b7dda8 bin/cold.package.elf
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:8: trailing whitespace.
++Compiled src/autons.cpp [OK]
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:9: trailing whitespace.
++Compiled src/driver_features.cpp [OK]
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:10: trailing whitespace.
++Compiled src/main.cpp [OK]
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:11: trailing whitespace.
++Compiled src/mechanisms.cpp [OK]
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:12: trailing whitespace.
++Adding timestamp [OK]
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:13: trailing whitespace.
++Linking hot project with ./bin/cold.package.elf and EZ-Template,libc,liblvgl,libm,libpros [OK]
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:14: trailing whitespace.
++Section sizes:
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:15: trailing whitespace.
++   text	   data	    bss	  total	    hex	filename
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:16: trailing whitespace.
++ 4.53KB  20.00B  46.02MB  46.02MB 2e04f2d bin/hot.package.elf
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:17: trailing whitespace.
++Creating cold package binary for VEX EDR V5 [DONE]
+
+codex/runs/FLM-V2-PROS-EZ-002/report/build-01.log:18: trailing whitespace.
++Creating bin/hot.package.bin for VEX EDR V5 [DONE]
+
+codex/runs/FLM-V2-PROS-EZ-002/report/cli-version.log:3: trailing whitespace.
++pros, version 3.5.6
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:3: trailing whitespace.
++                                                                               
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:4: trailing whitespace.
++ Usage: pros c apply [OPTIONS] QUERY...                                        
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:5: trailing whitespace.
++                                                                               
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:6: trailing whitespace.
++ Upgrade or install a template to a PROS project                               
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:7: trailing whitespace.
++ Visit https://pros.cs.purdue.edu/v5/cli/conductor.html to learn more          
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:8: trailing whitespace.
++                                                                               
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:9: trailing whitespace.
+++- Options -------------------------------------------------------------------+
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:10: trailing whitespace.
++|    --upgrade/--no-upg…                                 Allow upgrading      |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:11: trailing whitespace.
++|                                                        templates in a       |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:12: trailing whitespace.
++|                                                        project              |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:13: trailing whitespace.
++|    --install/--no-ins…                                 Allow installing     |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:14: trailing whitespace.
++|                                                        templates in a       |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:15: trailing whitespace.
++|                                                        project              |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:16: trailing whitespace.
++|    --download/--no-do…                                 Allow downloading    |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:17: trailing whitespace.
++|                                                        templates or only    |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:18: trailing whitespace.
++|                                                        allow local          |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:19: trailing whitespace.
++|                                                        templates            |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:20: trailing whitespace.
++|    --upgrade-user-fil…                                 Replace all user     |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:21: trailing whitespace.
++|                                                        files in a template  |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:22: trailing whitespace.
++|    --force                                             Force all system     |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:23: trailing whitespace.
++|                                                        files to be inserted |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:24: trailing whitespace.
++|                                                        into the project     |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:25: trailing whitespace.
++|    --force-apply                                       Force apply the      |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:26: trailing whitespace.
++|                                                        template,            |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:27: trailing whitespace.
++|                                                        disregarding if the  |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:28: trailing whitespace.
++|                                                        template is already  |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:29: trailing whitespace.
++|                                                        installed.           |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:30: trailing whitespace.
++|    --remove-empty-dir…                                 Remove empty         |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:31: trailing whitespace.
++|                                                        directories when     |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:32: trailing whitespace.
++|                                                        removing files       |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:33: trailing whitespace.
++|    --early-access/--n…  -ea/-nea                       Create a project     |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:34: trailing whitespace.
++|                                                        using the PROS 4     |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:35: trailing whitespace.
++|                                                        kernel               |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:36: trailing whitespace.
++| *  --project                      PATH                 PROS Project         |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:37: trailing whitespace.
++|                                                        directory or file    |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:38: trailing whitespace.
++|                                                        [default: .]         |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:39: trailing whitespace.
++|                                                        [required]           |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:40: trailing whitespace.
++|    --debug                                             Enable debugging     |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:41: trailing whitespace.
++|                                                        output               |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:42: trailing whitespace.
++|    --verbose                                           Enable verbose       |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:43: trailing whitespace.
++|                                                        output               |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:44: trailing whitespace.
++|    --log                -l        [DEBUG|INFO|WARNING  Logging level        |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:45: trailing whitespace.
++|                                   |ERROR|CRITICAL]                          |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:46: trailing whitespace.
++|    --logfile                      <PATH CHOICE>...     Log messages to a    |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:47: trailing whitespace.
++|                                                        file                 |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:48: trailing whitespace.
++|    --help                                              Show this message    |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:49: trailing whitespace.
++|                                                        and exit.            |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:50: trailing whitespace.
+++-----------------------------------------------------------------------------+
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-apply-help.log:51: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:3: trailing whitespace.
++                                                                               
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:4: trailing whitespace.
++ Usage: pros c uninstall [OPTIONS] [QUERY]...                                  
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:5: trailing whitespace.
++                                                                               
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:6: trailing whitespace.
++ Uninstall a template from a PROS project                                      
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:7: trailing whitespace.
++ Visit https://pros.cs.purdue.edu/v5/cli/conductor.html to learn more          
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:8: trailing whitespace.
++                                                                               
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:9: trailing whitespace.
+++- Options -------------------------------------------------------------------+
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:10: trailing whitespace.
++|    --remove-user                                     Also remove user files |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:11: trailing whitespace.
++|    --remove-empty-dirs/…                             Remove empty           |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:12: trailing whitespace.
++|                                                      directories when       |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:13: trailing whitespace.
++|                                                      removing files         |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:14: trailing whitespace.
++|    --no-make-clean                                   Do not run make clean  |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:15: trailing whitespace.
++|                                                      after removing         |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:16: trailing whitespace.
++| *  --project                  PATH                   PROS Project directory |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:17: trailing whitespace.
++|                                                      or file                |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:18: trailing whitespace.
++|                                                      [default: .]           |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:19: trailing whitespace.
++|                                                      [required]             |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:20: trailing whitespace.
++|    --debug                                           Enable debugging       |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:21: trailing whitespace.
++|                                                      output                 |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:22: trailing whitespace.
++|    --verbose                                         Enable verbose output  |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:23: trailing whitespace.
++|    --log                  -l  [DEBUG|INFO|WARNING|E  Logging level          |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:24: trailing whitespace.
++|                               RROR|CRITICAL]                                |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:25: trailing whitespace.
++|    --logfile                  <PATH CHOICE>...       Log messages to a file |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:26: trailing whitespace.
++|    --help                                            Show this message and  |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:27: trailing whitespace.
++|                                                      exit.                  |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:28: trailing whitespace.
+++-----------------------------------------------------------------------------+
+
+codex/runs/FLM-V2-PROS-EZ-002/report/conductor-uninstall-help.log:29: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-01-kernel.log:3: trailing whitespace.
++Updating pros-mainline... Done
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-01-kernel.log:4: trailing whitespace.
++Downloading kernel@4.2.3
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-01-kernel.log:5: trailing whitespace.
++Extracting kernel@4.2.3
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-01-kernel.log:6: trailing whitespace.
++Fetched kernel@4.2.3 from pros-mainline depot
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-01-kernel.log:7: trailing whitespace.
++Adding kernel@4.2.3 to registry...Done
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-01-kernel.log:8: trailing whitespace.
++The following user files have been deprecated: {'src\\main.cpp', 'include\\main.h'}. Do you want to update them? [y/N]: WARNING - pros.conductor.project:apply_template - Deprecated user files may cause weird quirks. See migration guidelines from kernel@4.2.3's release notes. - pros-cli version:3.5.6
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-01-kernel.log:9: trailing whitespace.
++Applying kernel@4.2.3
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-01-kernel.log:10: trailing whitespace.
++Finished applying kernel@4.2.3 to C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-02-liblvgl.log:3: trailing whitespace.
++Downloading liblvgl@9.2.0
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-02-liblvgl.log:4: trailing whitespace.
++Extracting liblvgl@9.2.0
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-02-liblvgl.log:5: trailing whitespace.
++Fetched liblvgl@9.2.0 from pros-mainline depot
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-02-liblvgl.log:6: trailing whitespace.
++Adding liblvgl@9.2.0 to registry...Done
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-02-liblvgl.log:7: trailing whitespace.
++Applying liblvgl@9.2.0
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-02-liblvgl.log:8: trailing whitespace.
++Finished applying liblvgl@9.2.0 to C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-03-uninstall-okapi.log:3: trailing whitespace.
++Uninstalling okapilib@5.0.0
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-03-uninstall-okapi.log:4: trailing whitespace.
++Removing okapilib@5.0.0...
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-04-fetch-ez.log:3: trailing whitespace.
++Extracting ../tools/EZ-Template@4.0.0-beta.6.zip
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-04-fetch-ez.log:4: trailing whitespace.
++Fetched EZ-Template@4.0.0-beta.6 from local depot
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-04-fetch-ez.log:5: trailing whitespace.
++Adding EZ-Template@4.0.0-beta.6 to registry...Done
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-05-apply-ez.log:3: trailing whitespace.
++Applying EZ-Template@4.0.0-beta.6
+
+codex/runs/FLM-V2-PROS-EZ-002/report/migration-05-apply-ez.log:4: trailing whitespace.
++Finished applying EZ-Template@4.0.0-beta.6 to C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-1/handback-check.txt:17: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/report/run-1/startup-evidence.txt:68: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:1: trailing whitespace.
++---
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:2: trailing whitespace.
++packet: FLM-V2-PROS-EZ-002
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:3: trailing whitespace.
++run: 2
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:4: trailing whitespace.
++model: gpt-6.1-sol
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:5: trailing whitespace.
++effort: high
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:9: trailing whitespace.
++---
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:10: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:11: trailing whitespace.
++# Run log — FLM-V2-PROS-EZ-002
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:12: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:13: trailing whitespace.
++## Dispatch
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:14: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:15: trailing whitespace.
++### Action 1 — Receive the restaged packet
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:16: trailing whitespace.
++- timestamp: 2026-12-07 14:27:42 CST
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:17: trailing whitespace.
++- tools: T3 Code dispatch; functions.exec / PowerShell
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:18: trailing whitespace.
++- objective: Execute the packet on this PC using Codex GPT-6.1 Sol High.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:19: trailing whitespace.
++- outcome: Packet received; original archive is present. No CLI dispatch, delegation, or model switch. Runtime identifies the requested model and effort; account usage percentage is not exposed by the available runtime.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:20: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:21: trailing whitespace.
++## Startup
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:22: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:23: trailing whitespace.
++### Action 2 — Read the startup ritual and inspect the envelope
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:24: trailing whitespace.
++- timestamp: 2026-12-07 14:27:42 CST
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:25: trailing whitespace.
++- tools: Get-Content; rg --files; Get-ChildItem; .NET ZipFile
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:26: trailing whitespace.
++- objective: Read harness in order, then packet in full, and locate the original base.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:27: trailing whitespace.
++- outcome: Read AGENTS, CONTEXT, HARNESS, PROCEDURE, OPEN_LOOPS in order and re-read the packet. Re-read HARNESS/PROCEDURE/OPEN_LOOPS to recover clipped tool output. Initial packet discovery occurred before the ritual; no files changed until after ritual completion. Inspected ancestor instruction locations (none found), run log frontmatter, envelope listing, archive entries. Preserved run-1 log/report under report/run-1.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:28: trailing whitespace.
++- notes: Packet overrides old cloud route, no-push, per-side scale, driver curve and physical-test stop rules for this authorized rework; hardware claims remain gated. Referenced harness README and pros-movement-research are not staged (README read failed); no outside source substituted. Initial staging tool invocation had a JavaScript parse error and executed nothing; corrected immediately.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:29: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:30: trailing whitespace.
++### Action 3 — Restage and verify the archive base
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:31: trailing whitespace.
++- timestamp: 2026-12-07 14:27:42 CST
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:32: trailing whitespace.
++- tools: PowerShell / .NET ZipFile; byte comparison
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:33: trailing whitespace.
++- objective: Replace hand-written staging with original project and only the authorized 60-to-40 defense return line; compare every archive file before copying to work.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:34: trailing whitespace.
++- outcome: In progress; raw result will be report/base-verification.txt.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:35: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:36: trailing whitespace.
++- timestamp: 2026-12-07 14:29:22 CST
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:37: trailing whitespace.
++- tools: .NET ZipFile; exact file comparison; Get-Content
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:38: trailing whitespace.
++- objective: Complete staging and inspect the thin-shell integration surfaces.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:39: trailing whitespace.
++- outcome: PASS, 358 project files match archive ez-template/ tree with exactly the authorized defense-return line changed; copied to work. Extraction initially rejected archive evidence/ entries; narrowed comparison to the packet's project tree. Initial regex replacement incorrectly produced 140.0; restored config from archive, used a MatchEvaluator, reran every comparison and explicitly printed the single correct changed line. No rework began before corrected confirmation.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:40: trailing whitespace.
++- notes: Base evidence is report/base-verification.txt. Read team main/driver/mechanisms/config/robot/autons, project Makefile/README, EZ slew.hpp and driver interface/default fields. Header has native opcontrol_speed_max_set, but no apparent driver-input slew interface; investigating before changing team code.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:41: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:42: trailing whitespace.
++## Work
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:43: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:44: trailing whitespace.
++### Action 4 — Inspect shipped EZ compatibility and local toolchain
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:45: trailing whitespace.
++- timestamp: 2026-12-07 14:29:22 CST
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:46: trailing whitespace.
++- tools: Get-Content; rg; Get-Command; file discovery; official upstream source lookup
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:47: trailing whitespace.
++- objective: Verify actual driver defaults and slew behavior, and find the real PROS toolchain beyond PATH.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:48: trailing whitespace.
++- outcome: In progress. PATH contains Python and Git, but no pros, make, arm-none-eabi-g++, or gh. Searched VS Code, Program Files and AppData; deep scan still running. Archive ships EZ 3.2.2 headers plus compiled firmware/EZ-Template.a, without library .cpp implementation.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:54: trailing whitespace.
++- notes: Header source and binary are staged, but library .cpp is not. Report must distinguish local header proof from supplementary upstream implementation. Initial evidence script assumed web-view line numbering; raw source includes more blank lines, so changed it to extract matching statements. make attempt cannot execute because make is absent; raw failure in report/build.log. Stop mandated by packet before choosing unspecified curve/brake values or inventing a driver slew path.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:72: trailing whitespace.
++- notes: STOP under the packet: shipped driver defaults conflict with requested curve/brake/slew settings, unspecified replacement values are needed, and there is no supported stock driver slew path. No branch, push, repo copy or PR attempted because there is no finished reworked project to publish. Repo checkout, Python claw series, docs, Drive and LemLib track untouched. Prior run remains under report/run-1. No person contacted.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/LOG.md:78: trailing whitespace.
++- notes: Frontmatter status is blocked per PROCEDURE's allowed stop status; packet acceptance requiring done remains unmet. No PR exists. Account usage percentage was unavailable; no usage claim made. Initial finalizer invocation had a JavaScript parse error before execution; corrected without filesystem effects.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/archive-to-base.diff:9: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/build.log:2: trailing whitespace.
++Working directory: 
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/build.log:5: trailing whitespace.
++& : The term 'make' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/build.log:12: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/build.log:12: new blank line at EOF.
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:110: trailing whitespace.
++PASS: 358 project files checked; no extras. Sole archive-to-base difference:
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:111: trailing whitespace.
++- constexpr double DEFENSE_RETURN_VEL_PCT = 60.0;  // v17 value; see flag
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:112: trailing whitespace.
+++ constexpr double DEFENSE_RETURN_VEL_PCT = 40.0;  // v17 value; see flag
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:119: trailing whitespace.
++--- archive/include/config.hpp
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:120: trailing whitespace.
+++++ input/base/include/config.hpp
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:121: trailing whitespace.
++@@ -123,7 +123,7 @@
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:122: trailing whitespace.
++ // ------------------------------------------------------------------
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:123: trailing whitespace.
++ constexpr double DEFENSE_SPIN_VEL_PCT = 90.0;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:124: trailing whitespace.
++ constexpr double DEFENSE_SPIN_DIR = 1.0;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:125: trailing whitespace.
++-constexpr double DEFENSE_RETURN_VEL_PCT = 60.0;  // v17 value; see flag
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:126: trailing whitespace.
+++constexpr double DEFENSE_RETURN_VEL_PCT = 40.0;  // v17 value; see flag
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:127: trailing whitespace.
++ 
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:128: trailing whitespace.
++ // ------------------------------------------------------------------
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:135: trailing whitespace.
++PASS: input/base: all 358 files equal original archive project, except only DEFENSE_RETURN_VEL_PCT 60.0 -> 40.0.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:136: trailing whitespace.
++PASS: work: all 358 files equal original archive project, except only DEFENSE_RETURN_VEL_PCT 60.0 -> 40.0.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:137: trailing whitespace.
++PASS: output: all 358 files equal original archive project, except only DEFENSE_RETURN_VEL_PCT 60.0 -> 40.0.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:138: trailing whitespace.
++PASS: no EZ header/library differences; no rework changes; base-to-work diff is empty.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:145: trailing whitespace.
++Reference: input/harness/CONTEXT.md v17 device map; Python v17 source is not staged.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:146: trailing whitespace.
++All 11 configured devices checked. Reversals checked in src/main.cpp construction.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:147: trailing whitespace.
++| Device | v17 reference port | Base/work/output port | Reversed | Type | Result |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:148: trailing whitespace.
++|---|---:|---:|---|---|---|
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:149: trailing whitespace.
++| Drive L1 | 10 | 10 | False | blue 6:1 | PASS |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:150: trailing whitespace.
++| Drive L2 | 9 | 9 | False | blue 6:1 | PASS |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:151: trailing whitespace.
++| Drive R1 | 1 | 1 | True | blue 6:1 | PASS |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:152: trailing whitespace.
++| Drive R2 | 2 | 2 | True | blue 6:1 | PASS |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:153: trailing whitespace.
++| Lift L1 | 7 | 7 | False | green 18:1 | PASS |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:154: trailing whitespace.
++| Lift L2 | 6 | 6 | False | green 18:1 | PASS |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:155: trailing whitespace.
++| Lift R1 | 4 | 4 | True | green 18:1 | PASS |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:156: trailing whitespace.
++| Lift R2 | 5 | 5 | True | green 18:1 | PASS |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:157: trailing whitespace.
++| RearSpinner | 21 | 21 | False | green 18:1 | PASS |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:158: trailing whitespace.
++| IMU | 15 | 15 | n/a | sensor | PASS |
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:165: trailing whitespace.
++PROS toolchain discovery, local PC, 2026-12-07T14:30:57.4524009-06:00
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:166: trailing whitespace.
++pros = NOT ON PATH
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:167: trailing whitespace.
++arm-none-eabi-g++ = NOT ON PATH
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:168: trailing whitespace.
++make = NOT ON PATH
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:169: trailing whitespace.
++VS Code extension directories:
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:170: trailing whitespace.
++.0dea524a-1032-4c3c-9a35-220614624909
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:171: trailing whitespace.
++.1701f7f5-c7f4-41ff-b428-4bd6010815bc
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:172: trailing whitespace.
++.1f1dbc77-4fe2-480d-9389-18fd68c180fa
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:173: trailing whitespace.
++.38aaf65d-6546-48a5-b6a5-b67aa24a54c7
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:174: trailing whitespace.
++.72b75ea8-8aca-43b8-8116-0e06aeb6be41
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:175: trailing whitespace.
++.d82fbb87-22e5-42c9-9938-7f17d444c1c9
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:176: trailing whitespace.
++.d88c232b-c685-4789-a950-febd33569ec1
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:177: trailing whitespace.
++.dab19885-b28a-458f-828f-a24932077072
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:178: trailing whitespace.
++.f0a01ac2-09a5-4982-a187-995b64b4fab4
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:179: trailing whitespace.
++.f1d6bfd3-77f9-4b66-8441-87b071793964
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:180: trailing whitespace.
++ms-dotnettools.csdevkit-3.40.215-win32-x64
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:181: trailing whitespace.
++ms-dotnettools.csharp-2.160.4-win32-x64
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:182: trailing whitespace.
++ms-dotnettools.vscode-dotnet-runtime-3.2.0
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:183: trailing whitespace.
++ms-python.debugpy-2026.6.0-win32-x64
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:184: trailing whitespace.
++ms-python.python-2026.10.0-win32-x64
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:185: trailing whitespace.
++ms-python.vscode-pylance-2026.3.1
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:186: trailing whitespace.
++ms-python.vscode-pylance-2026.4.1
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:187: trailing whitespace.
++ms-python.vscode-python-envs-1.36.0-win32-x64
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:188: trailing whitespace.
++ms-python.vscode-python-envs-1.40.0-win32-x64
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:189: trailing whitespace.
++ms-python.vscode-python-envs-1.44.0-win32-x64
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:190: trailing whitespace.
++openai.chatgpt-26.1120.50957-win32-x64
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:191: trailing whitespace.
++openai.codex-audio-26.1120.50957
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:192: trailing whitespace.
++vexrobotics.vexcode-0.8.2026020401
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:193: trailing whitespace.
++vexrobotics.vexfeedback-0.2.9
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:194: trailing whitespace.
++Recursive exact tool filename scan: C:/Users/viraa/.vscode
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:195: trailing whitespace.
++rg exit code: 1
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:196: trailing whitespace.
++(no matching files)
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:197: trailing whitespace.
++Recursive exact tool filename scan: C:/Program Files
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:198: trailing whitespace.
++rg exit code: 2
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:199: trailing whitespace.
++(no matching files)
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:200: trailing whitespace.
++Recursive exact tool filename scan: C:/Program Files (x86)
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:201: trailing whitespace.
++rg exit code: 1
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:202: trailing whitespace.
++(no matching files)
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:203: trailing whitespace.
++Recursive exact tool filename scan: C:\Users\viraa\AppData\Roaming
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:204: trailing whitespace.
++rg exit code: 1
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:205: trailing whitespace.
++(no matching files)
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:206: trailing whitespace.
++Recursive exact tool filename scan: C:\Users\viraa\AppData\Local
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:207: trailing whitespace.
++rg exit code: 1
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:214: trailing whitespace.
++Repeat Program Files scan exit: 2
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:221: trailing whitespace.
++Command: make
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:222: trailing whitespace.
++Working directory: 
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:223: trailing whitespace.
++C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:224: trailing whitespace.
++Result: no make executable; no compilation occurred.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:225: trailing whitespace.
++& : The term 'make' is not recognized as the name of a cmdlet, function, script file, or operable program. Check the 
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:226: trailing whitespace.
++spelling of the name, or if a path was included, verify that the path is correct and try again.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:227: trailing whitespace.
++At line:5 char:24
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:228: trailing whitespace.
+++ $buildOutput = try { & make 2>&1 | Out-String } catch { $_ | Out-Stri ...
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:229: trailing whitespace.
+++                        ~~~~
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:230: trailing whitespace.
++    + CategoryInfo          : ObjectNotFound: (make:String) [], CommandNotFoundException
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:237: trailing whitespace.
++work/include/robot.hpp:34:void team_opcontrol_loop();
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:238: trailing whitespace.
++work/include/config.hpp:53:constexpr double TURN_RATIO = 0.6;            // turn = 60% of mode drive value
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:239: trailing whitespace.
++work/include/config.hpp:63:constexpr double DRIVE_SCALE_L1 = 1.00;  // UNTESTED as a scale
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:240: trailing whitespace.
++work/include/config.hpp:64:constexpr double DRIVE_SCALE_L2 = 1.00;  // UNTESTED as a scale
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:241: trailing whitespace.
++work/include/config.hpp:65:constexpr double DRIVE_SCALE_R1 = 0.80;  // UNTESTED as a scale
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:242: trailing whitespace.
++work/include/config.hpp:66:constexpr double DRIVE_SCALE_R2 = 0.80;  // UNTESTED as a scale
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:243: trailing whitespace.
++work/include/config.hpp:74:constexpr double HEADING_KP = 1.0;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:244: trailing whitespace.
++work/include/config.hpp:80:// DEADBAND feeds both maps. SMOOTH_TAU is 0 in v17 (passthrough); the
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:245: trailing whitespace.
++work/include/config.hpp:88:constexpr double DEADBAND = 0.05;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:246: trailing whitespace.
++work/src\main.cpp:93:    team_opcontrol_loop();
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:247: trailing whitespace.
++work/src\driver_features.cpp:39:static double smooth_step(double prev, double target, double dt_s) {
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:248: trailing whitespace.
++work/src\driver_features.cpp:54:    int left_rpm = static_cast<int>(left_pct / 100.0 * cfg::DRIVE_MAX_RPM * cfg::DRIVE_SCALE_L1);
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:249: trailing whitespace.
++work/src\driver_features.cpp:55:    int right_rpm = static_cast<int>(right_pct / 100.0 * cfg::DRIVE_MAX_RPM * cfg::DRIVE_SCALE_R1);
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:250: trailing whitespace.
++work/src\driver_features.cpp:98:void team_opcontrol_loop() {
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:251: trailing whitespace.
++work/src\driver_features.cpp:134:            smooth_throttle = smooth_step(smooth_throttle, raw_throttle, cfg::DRIVER_LOOP_MS / 1000.0);
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:252: trailing whitespace.
++work/src\driver_features.cpp:135:            smooth_turn = smooth_step(smooth_turn, raw_turn, cfg::DRIVER_LOOP_MS / 1000.0);
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:253: trailing whitespace.
++work/src\driver_features.cpp:140:            if (std::fabs(throttle) < cfg::DEADBAND) throttle = 0.0;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:254: trailing whitespace.
++work/src\driver_features.cpp:141:            if (std::fabs(turn) < cfg::DEADBAND) turn = 0.0;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:255: trailing whitespace.
++work/src\driver_features.cpp:143:            double turn_pct = turn * mode_pct * cfg::TURN_RATIO;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:256: trailing whitespace.
++work/src\driver_features.cpp:155:                    turn_pct += clampd(err * cfg::HEADING_KP,
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:257: trailing whitespace.
++work/src\driver_features.cpp:164:            turn_pct = clampd(turn_pct, -mode_pct * cfg::TURN_RATIO,
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:264: trailing whitespace.
++work/include/robot.hpp:39:void lift_set_pct(double pct);        // velocity-only, torque untouched
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:265: trailing whitespace.
++work/include/robot.hpp:40:void lift_inches(double inches);      // v17 lift_inches mirror
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:266: trailing whitespace.
++work/src\mechanisms.cpp:29:void lift_set_pct(double pct) {
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:267: trailing whitespace.
++work/src\mechanisms.cpp:34:void lift_inches(double inches) {
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:268: trailing whitespace.
++work/src\autons.cpp:40:    lift_inches(cfg::AUTON_LIFT_INCHES);     // 3. raise the lift 1 inch
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:269: trailing whitespace.
++work/src\driver_features.cpp:32:static double heading_target_deg = 0.0;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:270: trailing whitespace.
++work/src\driver_features.cpp:62:    // a hard 1s timeout. EZ's pid_turn_set ends on exit conditions,
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:271: trailing whitespace.
++work/src\driver_features.cpp:66:    chassis.pid_turn_set(target, static_cast<int>(speed_pct * 127.0 / 100.0));
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:272: trailing whitespace.
++work/src\driver_features.cpp:125:        lift_set_pct(lift_in * cfg::LIFT_VEL_PCT);
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:273: trailing whitespace.
++work/src\driver_features.cpp:148:                    heading_target_deg = chassis.drive_imu_get();
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:274: trailing whitespace.
++work/src\driver_features.cpp:151:                double err = heading_target_deg - chassis.drive_imu_get();
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:281: trailing whitespace.
++Supplementary upstream inspection: exact v3.2.2 tag, not latest.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:282: trailing whitespace.
++Local archive contains headers and EZ-Template.a, but no EZ implementation .cpp.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:283: trailing whitespace.
++include/EZ-Template/slew.hpp: exact bytes equal upstream v3.2.2 = True
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:284: trailing whitespace.
++include/EZ-Template/drive/drive.hpp: exact bytes equal upstream v3.2.2 = True
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:285: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:286: trailing whitespace.
++https://raw.githubusercontent.com/EZ-Robotics/EZ-Template/v3.2.2/src/main.cpp
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:287: trailing whitespace.
++49:   chassis.opcontrol_drive_activebrake_set(0.0);   // Sets the active brake kP. We recommend ~2.  0 will disable.
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:288: trailing whitespace.
++50:   chassis.opcontrol_curve_default_set(0.0, 0.0);  // Defaults for curve. If using tank, only the first parameter is used. (Comment this line out if you have an SD card!)
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:289: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:290: trailing whitespace.
++https://raw.githubusercontent.com/EZ-Robotics/EZ-Template/v3.2.2/src/EZ-Template/drive/user_input.cpp
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:291: trailing whitespace.
++276:   l_out *= (opcontrol_speed_max / 127.0);
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:292: trailing whitespace.
++277:   r_out *= (opcontrol_speed_max / 127.0);
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:293: trailing whitespace.
++286: void Drive::opcontrol_speed_max_set(int speed) { opcontrol_speed_max = (double)speed; }
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:294: trailing whitespace.
++312: void Drive::opcontrol_arcade_standard(e_type stick_type) {
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:295: trailing whitespace.
++323:     fwd_stick = opcontrol_curve_left(clipped_joystick(master.get_analog(pros::E_CONTROLLER_ANALOG_LEFT_Y)));
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:296: trailing whitespace.
++324:     turn_stick = opcontrol_curve_right(clipped_joystick(master.get_analog(pros::E_CONTROLLER_ANALOG_RIGHT_X)));
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:297: trailing whitespace.
++327:     fwd_stick = opcontrol_curve_left(clipped_joystick(master.get_analog(pros::E_CONTROLLER_ANALOG_LEFT_Y)));
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:298: trailing whitespace.
++328:     turn_stick = opcontrol_curve_right(clipped_joystick(master.get_analog(pros::E_CONTROLLER_ANALOG_LEFT_X)));
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:299: trailing whitespace.
++332:   opcontrol_joystick_threshold_iterate(fwd_stick + turn_stick, fwd_stick - turn_stick);
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:300: trailing whitespace.
++356:   opcontrol_joystick_threshold_iterate(fwd_stick + turn_stick, fwd_stick - turn_stick);
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:301: trailing whitespace.
++Case-insensitive slew occurrences in entire user_input.cpp: 0
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:302: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:303: trailing whitespace.
++https://raw.githubusercontent.com/EZ-Robotics/EZ-Template/v3.2.2/src/EZ-Template/slew.cpp
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:304: trailing whitespace.
++35:   sign = util::sgn(target - current);
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:305: trailing whitespace.
++36:   x_intercept = current + ((constants.distance_to_travel * sign));
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:306: trailing whitespace.
++37:   y_intercept = max_speed * sign;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:307: trailing whitespace.
++38:   slope = ((sign * constants.min_speed) - y_intercept) / (x_intercept - 0 - current);  // y2-y1 / x2-x1
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:308: trailing whitespace.
++46:     error = x_intercept - current;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:309: trailing whitespace.
++49:     if (util::sgn(error) != sign)
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:310: trailing whitespace.
++50:       is_enabled = false;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:311: trailing whitespace.
++54:       last_output = ((slope * error) + y_intercept) * sign;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:312: trailing whitespace.
++57:     last_output = max_speed;
+
+codex/runs/FLM-V2-PROS-EZ-002/report/run-2/validation.md:313: trailing whitespace.
++
+
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:18: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:56: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:71: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:101: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:121: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:141: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:149: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:169: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:193: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:208: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:222: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:234: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:244: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:273: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:286: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:300: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:366: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:382: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:392: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:400: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:451: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:456: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:463: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:489: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:495: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:505: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:508: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:510: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:539: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:591: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:620: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:639: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:660: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:675: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:689: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:767: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:783: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:795: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:820: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:846: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:849: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:859: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:864: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:894: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:912: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:920: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:925: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:935: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:947: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:964: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:971: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:996: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:1002: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:1027: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:1032: trailing whitespace.
++ 
+codex/runs/FLM-V2-PROS-EZ-002/report/team.diff:1056: trailing whitespace.
++ 

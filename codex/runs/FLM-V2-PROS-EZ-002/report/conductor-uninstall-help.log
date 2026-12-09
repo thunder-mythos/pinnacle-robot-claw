@@ -1,0 +1,31 @@
+Command: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\tools\cli\pros.exe c uninstall --help
+Working directory: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+                                                                               
+ Usage: pros c uninstall [OPTIONS] [QUERY]...                                  
+                                                                               
+ Uninstall a template from a PROS project                                      
+ Visit https://pros.cs.purdue.edu/v5/cli/conductor.html to learn more          
+                                                                               
++- Options -------------------------------------------------------------------+
+|    --remove-user                                     Also remove user files |
+|    --remove-empty-dirs/…                             Remove empty           |
+|                                                      directories when       |
+|                                                      removing files         |
+|    --no-make-clean                                   Do not run make clean  |
+|                                                      after removing         |
+| *  --project                  PATH                   PROS Project directory |
+|                                                      or file                |
+|                                                      [default: .]           |
+|                                                      [required]             |
+|    --debug                                           Enable debugging       |
+|                                                      output                 |
+|    --verbose                                         Enable verbose output  |
+|    --log                  -l  [DEBUG|INFO|WARNING|E  Logging level          |
+|                               RROR|CRITICAL]                                |
+|    --logfile                  <PATH CHOICE>...       Log messages to a file |
+|    --help                                            Show this message and  |
+|                                                      exit.                  |
++-----------------------------------------------------------------------------+
+
+
+Exit code: 0

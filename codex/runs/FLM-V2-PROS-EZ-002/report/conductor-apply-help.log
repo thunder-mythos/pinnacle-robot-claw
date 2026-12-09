@@ -1,0 +1,53 @@
+Command: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\tools\cli\pros.exe c apply --help
+Working directory: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+                                                                               
+ Usage: pros c apply [OPTIONS] QUERY...                                        
+                                                                               
+ Upgrade or install a template to a PROS project                               
+ Visit https://pros.cs.purdue.edu/v5/cli/conductor.html to learn more          
+                                                                               
++- Options -------------------------------------------------------------------+
+|    --upgrade/--no-upg…                                 Allow upgrading      |
+|                                                        templates in a       |
+|                                                        project              |
+|    --install/--no-ins…                                 Allow installing     |
+|                                                        templates in a       |
+|                                                        project              |
+|    --download/--no-do…                                 Allow downloading    |
+|                                                        templates or only    |
+|                                                        allow local          |
+|                                                        templates            |
+|    --upgrade-user-fil…                                 Replace all user     |
+|                                                        files in a template  |
+|    --force                                             Force all system     |
+|                                                        files to be inserted |
+|                                                        into the project     |
+|    --force-apply                                       Force apply the      |
+|                                                        template,            |
+|                                                        disregarding if the  |
+|                                                        template is already  |
+|                                                        installed.           |
+|    --remove-empty-dir…                                 Remove empty         |
+|                                                        directories when     |
+|                                                        removing files       |
+|    --early-access/--n…  -ea/-nea                       Create a project     |
+|                                                        using the PROS 4     |
+|                                                        kernel               |
+| *  --project                      PATH                 PROS Project         |
+|                                                        directory or file    |
+|                                                        [default: .]         |
+|                                                        [required]           |
+|    --debug                                             Enable debugging     |
+|                                                        output               |
+|    --verbose                                           Enable verbose       |
+|                                                        output               |
+|    --log                -l        [DEBUG|INFO|WARNING  Logging level        |
+|                                   |ERROR|CRITICAL]                          |
+|    --logfile                      <PATH CHOICE>...     Log messages to a    |
+|                                                        file                 |
+|    --help                                              Show this message    |
+|                                                        and exit.            |
++-----------------------------------------------------------------------------+
+
+
+Exit code: 0

@@ -1,0 +1,6 @@
+Command: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\tools\cli\pros.exe c uninstall okapilib --no-make-clean
+Working directory: C:\Users\viraa\Viraaj\Projects\FLM-V2-PROS-EZ-002\work
+Uninstalling okapilib@5.0.0
+Removing okapilib@5.0.0...
+
+Exit code: 0

@@ -1,0 +1,1108 @@
+--- base/src/autons.cpp
++++ candidate/src/autons.cpp
+@@ -1,46 +1,30 @@
+-/**
+- * autons.cpp: EZ-Template variant. UNTESTED.
+- *
+- * EZ convention: default_constants() (called from initialize) loads
+- * the team's PID and exit-condition constants into the chassis, and
+- * each routine is a function registered with the selector in main.cpp.
+- *
+- * Every numeric constant below is EZ-Template's published example
+- * value, NOT a tune for this bot. All are UNTESTED and treated as
+- * wrong until tuned on the real robot.
+- */
+-
++// EZ computes every chassis PID. Carried EZ-001 tunes live in config.hpp.
+ #include "main.h"
+ 
+ void default_constants() {
+-    // PID constants (EZ example values).
+-    chassis.pid_heading_constants_set(7, 0, 45);
+-    chassis.pid_drive_constants_set(20, 0, 100);
+-    chassis.pid_turn_constants_set(3, 0.05, 20, 15);
+-    chassis.pid_swing_constants_set(6, 0, 65);
+-
+-    // Exit conditions (EZ example values): how long a motion must sit
+-    // inside the small error before it counts as settled, and the
+-    // large-error escape. These replace v17's fixed timeouts for EZ
+-    // motions; v17's 1s snap cap is NOT one of them (see README).
+-    chassis.pid_turn_exit_condition_set(80_ms, 3_deg, 250_ms, 7_deg, 500_ms, 500_ms);
+-    chassis.pid_drive_exit_condition_set(80_ms, 1_in, 250_ms, 3_in, 500_ms, 500_ms);
+-    chassis.pid_turn_chain_constant_set(3_deg);
+-    chassis.pid_swing_chain_constant_set(5_deg);
+-    chassis.pid_drive_chain_constant_set(3_in);
+-
+-    // API NOTE: pid_*_constants_set / slew_* names follow EZ-Template
+-    // v3 docs and example code. UNVERIFIED against installed headers.
++    const auto& h = cfg::HEADING_PID;
++    const auto& d = cfg::DRIVE_PID;
++    const auto& t = cfg::TURN_PID;
++    const auto& s = cfg::SWING_PID;
++    chassis.pid_heading_constants_set(h.kp, h.ki, h.kd, h.start_i);
++    chassis.pid_drive_constants_set(d.kp, d.ki, d.kd, d.start_i);
++    chassis.pid_turn_constants_set(t.kp, t.ki, t.kd, t.start_i);
++    chassis.pid_swing_constants_set(s.kp, s.ki, s.kd, s.start_i);
++    const auto& te = cfg::TURN_EXIT;
++    const auto& de = cfg::DRIVE_EXIT;
++    chassis.pid_turn_exit_condition_set(te.small_ms, te.small_error, te.big_ms, te.big_error,
++                                        te.velocity_ms, te.current_ms);
++    chassis.pid_drive_exit_condition_set(de.small_ms, de.small_error, de.big_ms, de.big_error,
++                                         de.velocity_ms, de.current_ms);
++    chassis.pid_turn_chain_constant_set(cfg::TURN_CHAIN_DEG);
++    chassis.pid_swing_chain_constant_set(cfg::SWING_CHAIN_DEG);
++    chassis.pid_drive_chain_constant_set(cfg::DRIVE_CHAIN_IN);
+ }
+ 
+ void auton_v17_parity() {
+-    // claw_v17.py run_autonomous (lines 318-322), in order:
+-    claw_set(true);                          // 1. close the claw
+-    pros::delay(cfg::AUTON_CLAW_SETTLE_MS);  // 2. settle 500 ms
+-    lift_inches(cfg::AUTON_LIFT_INCHES);     // 3. raise the lift 1 inch
+-    chassis.drive_set(0, 0);                 // 4. drive stopped
+-    // Parity note: v17's auton does not wait for IMU calibration.
+-    // EZ calibrates during initialize(), so exact parity is not
+-    // available in this variant either; flagged in the README.
++    claw_set(true);
++    pros::delay(cfg::AUTON_CLAW_SETTLE_MS);
++    lift_inches(cfg::AUTON_LIFT_INCHES);
++    chassis.drive_set(0, 0);
+ }
+ 
+--- base/src/driver_features.cpp
++++ candidate/src/driver_features.cpp
+@@ -1,171 +1,136 @@
+-/**
+- * driver_features.cpp: the v17 driver feature layer for the
+- * EZ-Template variant. UNTESTED.
+- *
+- * WHY THIS FILE EXISTS: EZ's built-in opcontrol functions
+- * (opcontrol_arcade_standard and friends) read the controller
+- * themselves and apply EZ's input curve and scaling internally.
+- * Thunder's driver rules cannot be injected into that path:
+- *   - modes 30/70 with per-mode Up/Down adjustment,
+- *   - turn capped at 60 percent of the mode value,
+- *   - smoothing-only stick handling (EZ's curve is set linear, but
+- *     v17's lag and deadband are still team semantics),
+- *   - snap turns with a hard 1s cap (EZ turns end on exit
+- *     conditions, not a wall-clock cap),
+- *   - defense mode with a captured-heading return.
+- * So the features are a parallel loop, like the plain scaffold's
+- * driver, writing drive velocity through the chassis' motor groups.
+- * opcontrol() in main.cpp picks exactly one path.
+- *
+- * COST, stated plainly: while this loop drives, EZ's auton-tuned
+- * driver assists (active brake, its slew on driver input) are not in
+- * the path. That trade is the variant's main integration cost.
+- */
+-
++// Single-cycle feature shell around stock EZ opcontrol. UNTESTED on hardware.
+ #include "main.h"
+ 
+-static double reg_adj_pct = cfg::DRIVE_START_REG;
+-static double fn_adj_pct = cfg::DRIVE_START_FN;
++#include <algorithm>
++#include <cmath>
++#include <cstdint>
++
++// The one master value lives for the program lifetime, not an opcontrol entry.
++static int master_speed_pct = cfg::MASTER_SPEED_START_PCT;
+ static bool defense_on = false;
+ static double defense_heading_deg = 0.0;
++static bool turn_active = false;
++static std::uint32_t turn_started_ms = 0;
++
++// Retained original heading-latch code/state, with the old P correction removed.
++// A later packet must express the hold through EZ before this can be enabled.
+ static bool heading_latched = false;
+ static double heading_target_deg = 0.0;
+-static bool claw_closed = true;  // initialize() closed it
++static_assert(!cfg::HEADING_HOLD_ENABLED, "Heading hold requires the later EZ implementation and CX-08/CX-09.");
+ 
+-static double clampd(double v, double lo, double hi) {
+-    return v < lo ? lo : (v > hi ? hi : v);
++static void heading_hold_observe() {
++    if (!cfg::HEADING_HOLD_ENABLED) {
++        heading_latched = false;
++        return;
++    }
++    // Original latching semantics only; no output/correction is implemented.
++    const int throttle = controller.get_analog(pros::E_CONTROLLER_ANALOG_LEFT_Y);
++    const int turn = controller.get_analog(pros::E_CONTROLLER_ANALOG_RIGHT_X);
++    if (turn == 0 && throttle != 0) {
++        if (!heading_latched) {
++            heading_target_deg = chassis.drive_imu_get();
++            heading_latched = true;
++        }
++    } else {
++        heading_latched = false;
++    }
+ }
+ 
+-static double smooth_step(double prev, double target, double dt_s) {
+-    if (cfg::SMOOTH_TAU_S <= 0.0) return target;  // v17: tau 0, passthrough
+-    double k = dt_s / (cfg::SMOOTH_TAU_S + dt_s);
+-    return prev + (target - prev) * k;
++static int ez_speed_from_pct(double pct) {
++    return static_cast<int>(std::lround(pct * 127.0 / 100.0));
+ }
+ 
+-// Raw side output in percent, with per-SIDE scales (v17's scales are
+-// uniform within each side, so this is equivalent for v17's values;
+-// per-motor splits inside a side cannot be expressed here either).
+-// API NOTE: writing through chassis.left_motors / right_motors follows
+-// EZ forum-documented access to the Drive object's motor vectors;
+-// UNVERIFIED against installed headers. If the access differs, this
+-// function is the only place that changes.
+-static void drive_sides_pct(double left_pct, double right_pct) {
++static void turn_stop() {
++    chassis.drive_mode_set(ez::DISABLE);
++    chassis.pid_targets_reset();
+     chassis.drive_brake_set(pros::E_MOTOR_BRAKE_COAST);
+-    int left_rpm = static_cast<int>(left_pct / 100.0 * cfg::DRIVE_MAX_RPM * cfg::DRIVE_SCALE_L1);
+-    int right_rpm = static_cast<int>(right_pct / 100.0 * cfg::DRIVE_MAX_RPM * cfg::DRIVE_SCALE_R1);
+-    for (auto& m : chassis.left_motors) m.move_velocity(left_rpm);
+-    for (auto& m : chassis.right_motors) m.move_velocity(right_rpm);
++    turn_active = false;
++    heading_latched = false;
+ }
+ 
+ static void turn_to_heading(double target, double speed_pct) {
+-    // v17 snap: target = current heading +/- 90, run at TURN_MAX with
+-    // a hard 1s timeout. EZ's pid_turn_set ends on exit conditions,
+-    // so the cap is enforced here by polling elapsed time and
+-    // cancelling into a stop. Heading source is the chassis IMU.
+-    // IMU CAVEAT: unproven until the by-hand heading check passes.
+-    chassis.pid_turn_set(target, static_cast<int>(speed_pct * 127.0 / 100.0));
+-    int start = pros::millis();
+-    while (pros::millis() - start < cfg::TURN_TIMEOUT_MS) {
+-        double error = target - chassis.drive_imu_get();
+-        while (error > 180.0) error -= 360.0;
+-        while (error < -180.0) error += 360.0;
+-        if (std::fabs(error) <= cfg::SNAP_TOL_DEG) break;
+-        pros::delay(10);
+-    }
+-    chassis.pid_targets_reset();
+     chassis.drive_brake_set(pros::E_MOTOR_BRAKE_BRAKE);
+-    chassis.drive_set(0, 0);
++    chassis.pid_turn_set(target, ez_speed_from_pct(speed_pct));
++    turn_started_ms = pros::millis();
++    turn_active = true;
+     heading_latched = false;
+ }
+ 
+-static void snap_turn(int direction) {
+-    turn_to_heading(chassis.drive_imu_get() + direction * 90.0,
+-                    cfg::TURN_MAX_PCT);
++static void turn_poll() {
++    const auto elapsed = static_cast<std::uint32_t>(pros::millis()) - turn_started_ms;
++    // Let EZ compute once before asking its own exit evaluator. This is the
++    // same nonblocking evaluator used inside EZ 4's pid_wait() TURN branch.
++    if (elapsed < ez::util::DELAY_TIME) return;
++    chassis.turnPID.velocity_sensor_secondary_set(chassis.drive_imu_accel_get());
++    const auto exit = chassis.turnPID.exit_condition({chassis.left_motors[0], chassis.right_motors[0]});
++    // EZ's settle/velocity/current exits finish normally. Time is only a guard.
++    if (exit != ez::RUNNING || elapsed >= cfg::TURN_TIMEOUT_MS ||
++        chassis.drive_mode_get() != ez::TURN) turn_stop();
+ }
+ 
+ static void defense_toggle() {
+     if (!defense_on) {
++        turn_stop();
++        defense_heading_deg = chassis.drive_imu_get();
+         defense_on = true;
+-        defense_heading_deg = chassis.drive_imu_get();
+     } else {
+         defense_on = false;
+-        // Return at DEFENSE_RETURN_VEL_PCT (v17's 60; v18's ordered 40
+-        // is one config line away, see config.hpp).
+         turn_to_heading(defense_heading_deg, cfg::DEFENSE_RETURN_VEL_PCT);
+     }
+ }
+ 
+-void team_opcontrol_loop() {
+-    double smooth_throttle = 0.0;
+-    double smooth_turn = 0.0;
++// SINGLE NAMED MOTION EXCEPTION: continuous defense spin has no EZ PID target.
++// Equal opposite side velocities, without any side/motor factors.
++static void defense_spin() {
++    const int rpm = static_cast<int>(cfg::DRIVE_SIGN * cfg::DEFENSE_SPIN_DIR *
++                                    cfg::DEFENSE_SPIN_VEL_PCT / 100.0 * cfg::DRIVE_MAX_RPM);
++    for (auto& motor : chassis.left_motors) motor.move_velocity(rpm);
++    for (auto& motor : chassis.right_motors) motor.move_velocity(-rpm);
++}
+ 
+-    while (true) {
+-        bool fn = controller.get_digital(pros::E_CONTROLLER_DIGITAL_R2);
++void driver_features_reset() {
++    defense_on = false;
++    turn_stop();
++    lift_set_pct(0);
++    spinner_set_pct(0);
++    // master_speed_pct is deliberately untouched: persists through the match.
++}
+ 
+-        if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_UP)) {
+-            if (fn) fn_adj_pct = clampd(fn_adj_pct + cfg::SPEED_ADJ_STEP, cfg::SPEED_ADJ_MIN, cfg::SPEED_ADJ_MAX);
+-            else reg_adj_pct = clampd(reg_adj_pct + cfg::SPEED_ADJ_STEP, cfg::SPEED_ADJ_MIN, cfg::SPEED_ADJ_MAX);
+-        }
+-        if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_DOWN)) {
+-            if (fn) fn_adj_pct = clampd(fn_adj_pct - cfg::SPEED_ADJ_STEP, cfg::SPEED_ADJ_MIN, cfg::SPEED_ADJ_MAX);
+-            else reg_adj_pct = clampd(reg_adj_pct - cfg::SPEED_ADJ_STEP, cfg::SPEED_ADJ_MIN, cfg::SPEED_ADJ_MAX);
+-        }
+-        if (fn && controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_LEFT)) snap_turn(-1);
+-        if (fn && controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_RIGHT)) snap_turn(+1);
+-        if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_Y)) defense_toggle();
+-        if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_B)) {
+-            claw_toggle();
+-            claw_closed = !claw_closed;
+-        }
++bool driver_features_poll() {
++    const bool fn = controller.get_digital(pros::E_CONTROLLER_DIGITAL_R2);
++    // Always consume arrow edges, including reserved Fn+Up/Down.
++    const bool up = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_UP);
++    const bool down = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_DOWN);
++    const bool left = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_LEFT);
++    const bool right = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_RIGHT);
++    if (!fn) {
++        if (up) master_speed_pct = std::min(master_speed_pct + cfg::SPEED_ADJ_STEP, cfg::SPEED_ADJ_MAX);
++        if (down) master_speed_pct = std::max(master_speed_pct - cfg::SPEED_ADJ_STEP, cfg::SPEED_ADJ_MIN);
++    }
++    // Native EZ maximum is the ONLY driver speed scaling used by team code.
++    chassis.opcontrol_speed_max_set(ez_speed_from_pct(master_speed_pct));
+ 
+-        // Mechanisms live in both branches, as in v17.
+-        double lift_in = 0.0;
+-        if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L1)) lift_in = 1.0;
+-        if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L2)) lift_in = -1.0;
+-        lift_set_pct(lift_in * cfg::LIFT_VEL_PCT);
+-        spinner_set_pct(controller.get_digital(pros::E_CONTROLLER_DIGITAL_R1) ? -100.0 : 0.0);
++    if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_Y)) defense_toggle();
++    if (fn && !defense_on && !turn_active) {
++        if (left) turn_to_heading(chassis.drive_imu_get() - cfg::SNAP_TURN_DEG, cfg::TURN_MAX_PCT);
++        else if (right) turn_to_heading(chassis.drive_imu_get() + cfg::SNAP_TURN_DEG, cfg::TURN_MAX_PCT);
++    }
++    if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_B)) claw_toggle();
+ 
+-        if (defense_on) {
+-            double spin = cfg::DRIVE_SIGN * cfg::DEFENSE_SPIN_DIR * cfg::DEFENSE_SPIN_VEL_PCT;
+-            drive_sides_pct(spin, -spin);
+-        } else {
+-            int raw_throttle = controller.get_analog(pros::E_CONTROLLER_ANALOG_LEFT_Y);
+-            int raw_turn = controller.get_analog(pros::E_CONTROLLER_ANALOG_RIGHT_X);
+-            smooth_throttle = smooth_step(smooth_throttle, raw_throttle, cfg::DRIVER_LOOP_MS / 1000.0);
+-            smooth_turn = smooth_step(smooth_turn, raw_turn, cfg::DRIVER_LOOP_MS / 1000.0);
++    double lift_pct = 0;
++    if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L1)) lift_pct = cfg::LIFT_VEL_PCT;
++    if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L2)) lift_pct = -cfg::LIFT_VEL_PCT;
++    lift_set_pct(lift_pct);
++    spinner_set_pct(controller.get_digital(pros::E_CONTROLLER_DIGITAL_R1) ? cfg::SPINNER_VEL_PCT : 0);
+ 
+-            double mode_pct = fn ? fn_adj_pct : reg_adj_pct;
+-            double throttle = smooth_throttle / 127.0;
+-            double turn = smooth_turn / 127.0;
+-            if (std::fabs(throttle) < cfg::DEADBAND) throttle = 0.0;
+-            if (std::fabs(turn) < cfg::DEADBAND) turn = 0.0;
+-
+-            double turn_pct = turn * mode_pct * cfg::TURN_RATIO;
+-            // Heading hold (v17): latch when driving straight, clear
+-            // on turn input. Same suspect IMU; UNPROVEN.
+-            if (turn == 0.0 && throttle != 0.0) {
+-                if (!heading_latched) {
+-                    heading_target_deg = chassis.drive_imu_get();
+-                    heading_latched = true;
+-                }
+-                double err = heading_target_deg - chassis.drive_imu_get();
+-                while (err > 180.0) err -= 360.0;
+-                while (err < -180.0) err += 360.0;
+-                if (std::fabs(err) > cfg::HEADING_TOL_DEG) {
+-                    turn_pct += clampd(err * cfg::HEADING_KP,
+-                                       -cfg::HEADING_MAX_CORR_PCT,
+-                                       cfg::HEADING_MAX_CORR_PCT);
+-                }
+-            } else {
+-                heading_latched = false;
+-            }
+-
+-            double throttle_pct = throttle * mode_pct * cfg::DRIVE_SIGN;
+-            turn_pct = clampd(turn_pct, -mode_pct * cfg::TURN_RATIO,
+-                             mode_pct * cfg::TURN_RATIO) * cfg::DRIVE_SIGN;
+-            drive_sides_pct(throttle_pct + turn_pct, throttle_pct - turn_pct);
+-        }
+-
+-        pros::delay(cfg::DRIVER_LOOP_MS);
++    if (defense_on) {
++        defense_spin();
++        return false;
+     }
++    if (turn_active) {
++        turn_poll();
++        if (turn_active) return false;
++    }
++    heading_hold_observe();
++    return true;
+ }
+--- base/src/main.cpp
++++ candidate/src/main.cpp
+@@ -1,94 +1,60 @@
+-/**
+- * main.cpp: EZ-Template variant for 65714X.
+- *
+- * PROS 4.1.1 / EZ-Template 3.2.2 compile verified. Untested on a robot.
+- *
+- * Structure follows the public EZ-Template example project: the
+- * ez::Drive chassis is constructed at file scope, initialize() prints
+- * the EZ banner, applies team constants via default_constants(), sets
+- * the driver curve defaults and brake mode, and registers autons with
+- * the selector; opcontrol() calls one of EZ's built-in drive schemes.
+- * EZ-Template itself is applied with the PROS conductor (see
+- * include/EZ-Template/APPLYING.md); its code is NOT vendored here.
+- *
+- * The team driver loop owns modes, snap, defense, and mechanisms.
+- */
+-
++// EZ-Template 4.0.0-beta.6, migrated from EZ-001. UNTESTED on hardware.
+ #include "main.h"
+ 
+-// ------------------------------------------------------------------
+-// Chassis constructor (EZ-Template convention). Negative port =
+-// reversed. First drive port list: {10, 9} (v17 L1, L2, not reversed).
+-// Right: {-1, -2} (v17 R1, R2 reversed). Then IMU port, wheel
+-// diameter, and wheel RPM (600 cartridge x 0.75 ratio = 450, from
+-// config.hpp; the derivation is recorded there, UNTESTED).
+-// ------------------------------------------------------------------
++// The base already supplied ground wheel RPM (450), without a ratio argument.
++// Keep that five-argument shape; folding 0.75 in again would count it twice.
+ ez::Drive chassis({cfg::DRIVE_L1_PORT, cfg::DRIVE_L2_PORT},
+                   {-cfg::DRIVE_R1_PORT, -cfg::DRIVE_R2_PORT},
+-                  cfg::IMU_PORT,            // 15
+-                  cfg::WHEEL_DIAMETER_IN,   // 3.25
+-                  cfg::DRIVE_WHEEL_RPM);    // 450
++                  cfg::IMU_PORT, cfg::WHEEL_DIAMETER_IN, cfg::DRIVE_WHEEL_RPM);
+ 
+ pros::Controller controller(pros::E_CONTROLLER_MASTER);
+-
+ pros::MotorGroup liftMotors({cfg::LIFT_L1_PORT, cfg::LIFT_L2_PORT,
+-                             -cfg::LIFT_R1_PORT, -cfg::LIFT_R2_PORT},
+-                            pros::MotorGearset::green);
++                            -cfg::LIFT_R1_PORT, -cfg::LIFT_R2_PORT},
++                           pros::MotorGearset::green);
+ pros::Motor spinner(cfg::SPINNER_PORT, pros::MotorGearset::green);
+ pros::adi::DigitalOut claw(cfg::CLAW_ADI_PORT);
+ 
+-// Auton selector (EZ-Template convention): pages of routines the
+-// driver flips through on the brain screen before a match.
++void initialize() {
++    claw_set(true);  // startup closes the claw FIRST
++    mechanisms_initialize();
++    ez::ez_template_print();
++    pros::delay(cfg::EZ_STARTUP_DELAY_MS);
+ 
+-/**
+- * Runs as soon as the program starts. v17 startup order is preserved
+- * where EZ allows it: the claw closes FIRST, before chassis setup.
+- * (EZ's own initialize also configures legacy ports; the 500 ms delay
+- * in the example project is theirs, kept.)
+- */
+-void initialize() {
+-    claw_set(true);  // v17 startup() parity: claw first
+-    mechanisms_initialize();
+-
+-    ez::ez_template_print();
+-    pros::delay(500);  // EZ example: let legacy ports configure
+-
+-    // Configure chassis controls (EZ example order).
+-    chassis.opcontrol_curve_buttons_toggle(false);
+-    chassis.opcontrol_drive_activebrake_set(0.0);  // active brake off
+-    // Driver curve defaults 0, 0 = LINEAR. Deliberate: Thunder's rule
+-    // is never curve the joystick, only smooth the stick values. EZ's
+-    // default curve is an expo; shipping it would break the rule.
+-    // Keep the curve fixed at linear for the v17 driver path.
+-    chassis.opcontrol_curve_default_set(0.0, 0.0);
+-    chassis.opcontrol_curve_buttons_left_set(pros::E_CONTROLLER_DIGITAL_LEFT,
+-                                             pros::E_CONTROLLER_DIGITAL_RIGHT);
+-    chassis.opcontrol_curve_buttons_right_set(pros::E_CONTROLLER_DIGITAL_Y,
+-                                              pros::E_CONTROLLER_DIGITAL_A);
+-
+-    default_constants();  // team PID constants, from autons.cpp
+-
++    for (auto& motor : chassis.left_motors) motor.set_gearing(pros::E_MOTOR_GEAR_BLUE);
++    for (auto& motor : chassis.right_motors) motor.set_gearing(pros::E_MOTOR_GEAR_BLUE);
++    chassis.drive_current_limit_set(cfg::MOTOR_CURRENT_LIMIT_MA);
++    default_constants();
+     chassis.drive_brake_set(pros::E_MOTOR_BRAKE_COAST);
+     ez::as::auton_selector.autons_add({{"v17 parity", auton_v17_parity}});
+-    chassis.initialize();  // Start chassis services and calibrate its IMU.
++    chassis.initialize();
++    // Set starting curves AFTER SD initialization to establish actual 2.1.
++    // EZ's buttons still tune them live afterward.
++    chassis.opcontrol_curve_default_set(cfg::DRIVER_CURVE, cfg::DRIVER_CURVE);
++    chassis.opcontrol_drive_activebrake_set(cfg::DRIVER_ACTIVE_BRAKE_KP);
++    chassis.opcontrol_joystick_threshold_set(cfg::DRIVER_JOYSTICK_THRESHOLD);
++    chassis.opcontrol_curve_buttons_left_set(cfg::CURVE_DECREASE_BUTTON, cfg::CURVE_INCREASE_BUTTON);
++    chassis.opcontrol_curve_buttons_right_set(cfg::CURVE_DECREASE_BUTTON, cfg::CURVE_INCREASE_BUTTON);
++    chassis.opcontrol_curve_buttons_toggle(true);
+     ez::as::initialize();
+-    // API NOTE: opcontrol_* / drive_brake_set / selector names follow
+-    // EZ-Template v3 conventions as published in its docs and example
+-    // project. UNVERIFIED against the installed headers; first build
+-    // on the PC settles them.
+ }
+ 
+-void disabled() {}
+-
++void disabled() { driver_features_reset(); }
+ void competition_initialize() {}
+ 
+ void autonomous() {
++    driver_features_reset();
+     chassis.drive_sensor_reset();
+     chassis.drive_brake_set(pros::E_MOTOR_BRAKE_HOLD);
+     ez::as::auton_selector.selected_auton_call();
+ }
+ 
+ void opcontrol() {
++    driver_features_reset();  // master slider deliberately survives re-entry
+     chassis.drive_brake_set(pros::E_MOTOR_BRAKE_COAST);
+-    team_opcontrol_loop();
++    while (true) {
++        // Only EZ reads/mixes/shapes the driving sticks. Yield chassis
++        // ownership to an EZ turn or the named continuous-spin exception.
++        if (driver_features_poll()) chassis.opcontrol_arcade_standard(ez::SPLIT);
++        pros::delay(ez::util::DELAY_TIME);
++    }
+ }
+--- base/src/mechanisms.cpp
++++ candidate/src/mechanisms.cpp
+@@ -1,22 +1,18 @@
+-/**
+- * mechanisms.cpp: claw, lift, spinner for the EZ-Template variant.
+- *
+- * Same v17 semantics as the other variants: velocity-only control,
+- * lift brakes HOLD at rest. The drive motors belong to the EZ
+- * chassis, so the one-time current-limit pin here covers only the
+- * mechanism motors; EZ manages the drive base. All UNTESTED.
+- */
+-
++// v17 mechanisms with the packet's EZ acceleration-only lift slew. UNTESTED.
+ #include "main.h"
+ 
++#include <cmath>
++
+ static bool claw_state = false;
++static ez::slew lift_slew;  // ONE shared class instance, driver and autonomous
++static double driver_lift_pct = 0;
+ 
+ void mechanisms_initialize() {
+     liftMotors.set_current_limit_all(cfg::MOTOR_CURRENT_LIMIT_MA);
+     spinner.set_current_limit(cfg::MOTOR_CURRENT_LIMIT_MA);
+     liftMotors.set_brake_mode_all(pros::E_MOTOR_BRAKE_HOLD);
+-    // API NOTE: MotorGroup *_all setter names are UNVERIFIED against
+-    // the installed PROS 4 headers; fixes stay local to this function.
++    liftMotors.set_encoder_units_all(pros::E_MOTOR_ENCODER_DEGREES);
++    lift_slew.constants_set(cfg::LIFT_SLEW_DISTANCE_DEG, cfg::LIFT_SLEW_MIN_PCT);
+ }
+ 
+ void claw_set(bool closed) {
+@@ -26,41 +22,65 @@
+ 
+ void claw_toggle() { claw_set(!claw_state); }
+ 
++static int lift_rpm(double pct) {
++    return static_cast<int>(std::lround(pct / 100.0 * cfg::LIFT_MAX_RPM));
++}
++
+ void lift_set_pct(double pct) {
+-    int rpm = static_cast<int>(pct / 100.0 * cfg::LIFT_MAX_RPM);
+-    liftMotors.move_velocity(rpm);
++    if (pct == 0) {
++        driver_lift_pct = 0;
++        liftMotors.brake();  // HOLD; acceleration-only slew does not soften release
++        return;
++    }
++    const double current = liftMotors.get_position();  // motor degrees
++    if (!std::isfinite(current)) {
++        driver_lift_pct = 0;
++        liftMotors.brake();
++        return;
++    }
++    if (pct != driver_lift_pct) {
++        const double direction = pct > 0 ? 1.0 : -1.0;
++        // Target provides direction; driver lift has no finite position goal.
++        lift_slew.initialize(true, std::fabs(pct),
++                             current + direction * cfg::LIFT_SLEW_DISTANCE_DEG, current);
++        driver_lift_pct = pct;
++    }
++    const double speed = lift_slew.iterate(current);
++    liftMotors.move_velocity(lift_rpm(pct > 0 ? speed : -speed));
+ }
+ 
+ void lift_inches(double inches) {
+-    // Wait for every lift motor to reach its own target. A velocity
+-    // check immediately after issuing the command can read zero before
+-    // the motors start and cancel the move. No timeout, as in v17.
+-    double deg = inches * cfg::LIFT_DEG_PER_INCH;
+-    int rpm = static_cast<int>(cfg::LIFT_VEL_PCT / 100.0 * cfg::LIFT_MAX_RPM);
+-    auto start = liftMotors.get_position_all();
+-    if (start.size() != 4) return;
++    const double degrees = inches * cfg::LIFT_DEG_PER_INCH;
++    const auto start = liftMotors.get_position_all();
++    if (start.size() != cfg::LIFT_MOTOR_COUNT) return;
+     for (double position : start) {
+         if (!std::isfinite(position)) return;
+     }
+-    liftMotors.move_relative(deg, rpm);
+-    // UNTESTED: one motor degree completion tolerance depends on encoder
+-    // accuracy, load, and the motor controller's position loop.
+-    constexpr double LIFT_POSITION_TOLERANCE_DEG = 1.0;
++    driver_lift_pct = 0;
++    lift_slew.initialize(true, cfg::LIFT_VEL_PCT, start[0] + degrees, start[0]);
++    // Positioning remains the motors' own controller; EZ slew only sets its
++    // velocity ceiling. No team PID and no reissuing relative targets in a loop.
++    liftMotors.move_relative(degrees, lift_rpm(lift_slew.iterate(start[0])));
+     while (true) {
+-        auto position = liftMotors.get_position_all();
+-        bool complete = position.size() == start.size();
+-        for (std::size_t i = 0; complete && i < start.size(); ++i) {
+-            if (!std::isfinite(start[i]) || !std::isfinite(position[i]) ||
+-                std::fabs(position[i] - (start[i] + deg)) > LIFT_POSITION_TOLERANCE_DEG)
++        const auto position = liftMotors.get_position_all();
++        if (position.size() != start.size()) {
++            liftMotors.brake();
++            return;
++        }
++        bool complete = true;
++        for (std::size_t i = 0; i < start.size(); ++i) {
++            if (!std::isfinite(position[i])) {
++                liftMotors.brake();
++                return;
++            }
++            if (std::fabs(position[i] - (start[i] + degrees)) > cfg::LIFT_POSITION_TOLERANCE_DEG)
+                 complete = false;
+         }
+         if (complete) break;
+-        pros::delay(10);
++        liftMotors.modify_profiled_velocity(lift_rpm(lift_slew.iterate(position[0])));
++        pros::delay(ez::util::DELAY_TIME);
+     }
+-    liftMotors.move_velocity(0);
++    liftMotors.brake();
+ }
+ 
+-void spinner_set_pct(double pct) {
+-    int rpm = static_cast<int>(pct / 100.0 * cfg::LIFT_MAX_RPM);
+-    spinner.move_velocity(rpm);
+-}
++void spinner_set_pct(double pct) { spinner.move_velocity(lift_rpm(pct)); }
+--- base/include/config.hpp
++++ candidate/include/config.hpp
+@@ -1,158 +1,95 @@
+ #pragma once
+-/**
+- * config.hpp: every port and tune constant for the 65714X EZ-Template variant.
+- *
+- * Mirrored from claw_v17.py (line numbers cited per section).
+- * EVERY tune value here is UNTESTED: nothing has run on hardware.
+- * Treat each one as wrong until Thunder tests it by hand or verifies the
+- * math with everything it relies on also verified.
+- *
+- * Standing rules baked in (Thunder's orders):
+- *  - Per-motor factors are SCALES, never caps.
+- *  - Lift and drive torque stays 100. Control touches velocity only.
+- *  - Never curve the joystick; only smooth the stick values. (This is why
+- *    EZ-Template's driver curves are set to 0 = linear in initialize(),
+- *    and why v17's smoothing runs in team code. See README.)
+- *  - Heading features (snap, heading hold, defense return) all read the
+- *    IMU rotation. The by-hand IMU heading check is still UNDONE and the
+- *    heading may not be changing at all on the real bot. No drive or
+- *    snap-turn claim stands until that check and the wheels-up test pass.
+- */
+ 
++#include "pros/misc.h"
++
++// FLM-V2-PROS-EZ-002. Every robot tune is UNTESTED, including carried
++// EZ-001 values. Thunder owns tuning; a build proves no robot behavior.
+ namespace cfg {
++// v17 device map. Negative port at construction means reversed.
++constexpr int DRIVE_L1_PORT = 10;  // blue 6:1, forward
++constexpr int DRIVE_L2_PORT = 9;   // blue 6:1, forward
++constexpr int DRIVE_R1_PORT = 1;   // blue 6:1, reversed
++constexpr int DRIVE_R2_PORT = 2;   // blue 6:1, reversed
++constexpr int LIFT_L1_PORT = 7;    // green 18:1, forward
++constexpr int LIFT_L2_PORT = 6;    // green 18:1, forward
++constexpr int LIFT_R1_PORT = 4;    // green 18:1, reversed
++constexpr int LIFT_R2_PORT = 5;    // green 18:1, reversed
++constexpr int SPINNER_PORT = 21;  // green 18:1, forward; hardware removed
++constexpr int IMU_PORT = 15;
++constexpr char CLAW_ADI_PORT = 'A';
++constexpr int LIFT_MOTOR_COUNT = 4;  // device count, not a tune
+ 
+-// ------------------------------------------------------------------
+-// Ports: claw_v17.py lines 7-19.
+-// PROS 4 / LemLib convention: reversal is a negative port in the
+-// MotorGroup list (see main.cpp device construction).
+-// ------------------------------------------------------------------
+-constexpr int DRIVE_L1_PORT = 10;  // 6:1 blue, not reversed
+-constexpr int DRIVE_L2_PORT = 9;   // 6:1 blue, not reversed
+-constexpr int DRIVE_R1_PORT = 1;   // 6:1 blue, REVERSED
+-constexpr int DRIVE_R2_PORT = 2;   // 6:1 blue, REVERSED
+-constexpr int LIFT_L1_PORT = 7;    // 18:1 green, not reversed
+-constexpr int LIFT_L2_PORT = 6;    // 18:1 green, not reversed
+-constexpr int LIFT_R1_PORT = 4;    // 18:1 green, REVERSED
+-constexpr int LIFT_R2_PORT = 5;    // 18:1 green, REVERSED
+-constexpr int SPINNER_PORT = 21;   // RearSpinner, 18:1 green, not reversed
+-constexpr int IMU_PORT = 15;
+-constexpr char CLAW_ADI_PORT = 'A';  // three-wire port A, pneumatic claw
++// Cartridge ceilings and full current; never reduced for speed control.
++constexpr double DRIVE_MAX_RPM = 600.0;
++constexpr double LIFT_MAX_RPM = 200.0;
++constexpr int MOTOR_CURRENT_LIMIT_MA = 2500;
+ 
+-// Cartridge ceilings (hardware facts, not tune values).
+-constexpr double DRIVE_MAX_RPM = 600.0;  // blue 6:1
+-constexpr double LIFT_MAX_RPM = 200.0;   // green 18:1
++// UNTESTED driver tunes: depend on EZ opcontrol, drivetrain/load and driver.
++constexpr double DRIVER_CURVE = 2.1;
++constexpr double DRIVER_ACTIVE_BRAKE_KP = 2.0;
++constexpr int DRIVER_JOYSTICK_THRESHOLD = 5;
++constexpr int MASTER_SPEED_START_PCT = 100;
++constexpr int SPEED_ADJ_STEP = 10;
++constexpr int SPEED_ADJ_MIN = 10;
++constexpr int SPEED_ADJ_MAX = 100;
++// Free buttons tune BOTH EZ curves live, leaving arrows/Y to team features.
++constexpr auto CURVE_DECREASE_BUTTON = pros::E_CONTROLLER_DIGITAL_X;
++constexpr auto CURVE_INCREASE_BUTTON = pros::E_CONTROLLER_DIGITAL_A;
+ 
+-// ------------------------------------------------------------------
+-// Drive constants: claw_v17.py lines 24-35.
+-// Torque: v17 sets max torque 100% on every motor at startup and never
+-// changes it. The mirror pins the current limit at the V5 smart motor
+-// maximum (2500 mA) once in initialize() and never touches it again.
+-// All control is velocity-only.
+-// ------------------------------------------------------------------
+-constexpr int MOTOR_CURRENT_LIMIT_MA = 2500;  // V5 smart motor max
+-constexpr double TURN_RATIO = 0.6;            // turn = 60% of mode drive value
+-constexpr double TURN_MAX_PCT = 60.0;         // snap turn velocity, percent
++// UNTESTED feature switch. Original latching state stays in the tree.
++// Enabling needs the later EZ-based hold packet and CX-08/CX-09.
++constexpr bool HEADING_HOLD_ENABLED = false;
+ 
+-// Per-motor drive factors, as SCALES (Thunder's rule: scales, never caps).
+-// v17 lines 31-34 carry 100/100/80/80 as clamp bounds; the values are
+-// mirrored here and applied as multipliers on the commanded velocity.
+-// NOTE (EZ-Template): the Drive object commands whole sides, so these
+-// scales are applied by team code per SIDE. Per-MOTOR scales inside a
+-// side cannot be expressed through the Drive object; see README
+-// "needs rework".
+-constexpr double DRIVE_SCALE_L1 = 1.00;  // UNTESTED as a scale
+-constexpr double DRIVE_SCALE_L2 = 1.00;  // UNTESTED as a scale
+-constexpr double DRIVE_SCALE_R1 = 0.80;  // UNTESTED as a scale
+-constexpr double DRIVE_SCALE_R2 = 0.80;  // UNTESTED as a scale
+-
+-constexpr double DRIVE_SIGN = -1.0;  // UNVERIFIED on PROS; wheels-up test decides
+-
+-// ------------------------------------------------------------------
+-// Heading hold: claw_v17.py lines 37-39. UNTESTED.
+-// Same IMU caveat as the header: unproven until the by-hand check.
+-// ------------------------------------------------------------------
+-constexpr double HEADING_KP = 1.0;
+-constexpr double HEADING_MAX_CORR_PCT = 20.0;
+-constexpr double HEADING_TOL_DEG = 1.0;
+-
+-// ------------------------------------------------------------------
+-// Stick handling: claw_v17.py lines 40-41, 56.
+-// DEADBAND feeds both maps. SMOOTH_TAU is 0 in v17 (passthrough); the
+-// first-order lag mechanism is ported in main.cpp.
+-// FLAG: v17's drive_map knee (KNEE_STICK/KNEE_VEL) is a two-segment
+-// stick-shaping map. It sits against the "never curve the joystick"
+-// rule, is NOT ported into this variant's pipeline, and stays here as
+-// a record. Dropping vs restoring it is Thunder's call; LemLib's own
+-// ExpoDriveCurve is configured linear in main.cpp for the same reason.
+-// ------------------------------------------------------------------
+-constexpr double DEADBAND = 0.05;
+-constexpr double KNEE_STICK = 0.85;    // v17 record only, NOT applied
+-constexpr double KNEE_VEL_PCT = 50.0;  // v17 record only, NOT applied
+-constexpr double SMOOTH_TAU_S = 0.0;   // v17 line 56; 0 = no smoothing today
+-
+-// ------------------------------------------------------------------
+-// Drive modes: claw_v17.py lines 59-63. UNTESTED.
+-// Regular (slow) starts at 30, Function (fast, R2 held) starts at 70.
+-// Up/Down adjust the ACTIVE mode in steps of 10, clamped 10..100, and
+-// the adjusted values persist through the match (reset on restart).
+-// ------------------------------------------------------------------
+-constexpr double DRIVE_START_REG = 30.0;
+-constexpr double DRIVE_START_FN = 70.0;
+-constexpr double SPEED_ADJ_STEP = 10.0;
+-constexpr double SPEED_ADJ_MIN = 10.0;
+-constexpr double SPEED_ADJ_MAX = 100.0;
+-
+-// ------------------------------------------------------------------
+-// Snap turns: claw_v17.py lines 53-55. UNTESTED, IMU caveat applies.
+-// In this variant a snap is an EZ pid_turn_set to current +/- 90 at
+-// TURN_MAX_PCT. v17's hard 1s cap does NOT map onto EZ's exit
+-// conditions; the wrapper in driver_features.cpp enforces the cap by
+-// watching elapsed time and cancelling. UNVERIFIED (see README).
+-// ------------------------------------------------------------------
+-constexpr double SNAP_TOL_DEG = 3.0;
+-constexpr int TURN_TIMEOUT_MS = 1000;  // hard 1s cap, same as v17
+-
+-// ------------------------------------------------------------------
+-// Defense mode: claw_v17.py lines 65-67. UNTESTED.
+-// Y toggles. Spin at 90 while on. Toggling off returns to the heading
+-// captured when defense started.
+-// DISCREPANCY FLAG: DEFENSE_RETURN_VEL is 60.0 in v17 (line 67).
+-// Thunder ordered 40 on Nov 7; claw_v18.py line 67 carries 40.0 and is
+-// awaiting his push-or-kill. This variant mirrors v17. If the v18
+-// state is adopted, change this one line to 40.0.
+-// ------------------------------------------------------------------
++// UNTESTED snap/defense tunes: depend on IMU, EZ PID/exits, CX-08/CX-09.
++constexpr double SNAP_TURN_DEG = 90.0;
++constexpr double TURN_MAX_PCT = 60.0;
++constexpr int TURN_TIMEOUT_MS = 1000;  // safety guard, not normal completion
+ constexpr double DEFENSE_SPIN_VEL_PCT = 90.0;
+ constexpr double DEFENSE_SPIN_DIR = 1.0;
+-constexpr double DEFENSE_RETURN_VEL_PCT = 40.0;  // v17 value; see flag
++constexpr double DEFENSE_RETURN_VEL_PCT = 40.0;
++constexpr double DRIVE_SIGN = -1.0;  // carried sign ONLY for raw defense spin
+ 
+-// ------------------------------------------------------------------
+-// Lift and geometry: claw_v17.py lines 44-51. UNTESTED.
+-// ------------------------------------------------------------------
++// UNTESTED mechanisms/geometry: depend on motors, geometry and load.
+ constexpr double LIFT_VEL_PCT = 50.0;
++constexpr double SPINNER_VEL_PCT = -100.0;
++constexpr double LIFT_DEG_PER_INCH = 64.0;
++constexpr double LIFT_POSITION_TOLERANCE_DEG = 1.0;  // carried position wait
+ constexpr double WHEEL_DIAMETER_IN = 3.25;
+-constexpr double DRIVE_GEAR_RATIO = 0.75;
+-constexpr double LIFT_DEG_PER_INCH = 64.0;
++constexpr double DRIVE_GEAR_RATIO = 0.75;  // record only, not passed to Drive
++// MATH-VERIFIED arithmetic: 600 * 0.75 = 450. Geometry remains UNTESTED.
++constexpr double DRIVE_WHEEL_RPM = 450.0;
++constexpr double TRACK_WIDTH_IN = 11.5;  // UNTESTED PLACEHOLDER, MEASURE ME
+ 
+-// Wheel RPM at the ground, for the EZ-Template Drive constructor's
+-// ratio argument: 600 RPM cartridge x 0.75 external ratio = 450.
+-// Derivation recorded; the ratio itself comes from v17 line 49.
+-// UNTESTED.
+-constexpr double DRIVE_WHEEL_RPM = 450.0;
++// UNTESTED acceleration-only lift slew; depends on degree encoders/load.
++// 1 inch * 64 deg/in = 64 degrees: MATH-VERIFIED arithmetic only.
++// EZ 4 ramps toward 127 over this distance, then caps at commanded 50.
++// It reaches 50 BEFORE traveling 64 degrees. No team ramp-down.
++constexpr double LIFT_SLEW_DISTANCE_DEG = 64.0;
++constexpr int LIFT_SLEW_MIN_PCT = 25;  // packet starting value, must tune
+ 
+-// TRACK WIDTH: v17 does not record it, and the EZ Drive constructor
+-// does not take it (EZ turns are IMU/encoder based, not geometric).
+-// Kept here for parity with the other variants. PLACEHOLDER.
+-constexpr double TRACK_WIDTH_IN = 11.5;  // PLACEHOLDER, MEASURE ME
++// UNTESTED carried EZ-001 PID/exit/chain tunes. EZ owns computation.
++// Depend on chassis, IMU, encoders, load and the new EZ exit semantics.
++struct PidTune { double kp, ki, kd, start_i; };
++constexpr PidTune HEADING_PID{7, 0, 45, 0};
++constexpr PidTune DRIVE_PID{20, 0, 100, 0};
++constexpr PidTune TURN_PID{3, 0.05, 20, 15};
++constexpr PidTune SWING_PID{6, 0, 65, 0};
++struct ExitTune {
++    int small_ms;
++    double small_error;
++    int big_ms;
++    double big_error;
++    int velocity_ms;
++    int current_ms;
++};
++constexpr ExitTune TURN_EXIT{80, 3, 250, 7, 500, 500};  // degrees
++constexpr ExitTune DRIVE_EXIT{80, 1, 250, 3, 500, 500};  // inches
++constexpr double TURN_CHAIN_DEG = 3;
++constexpr double SWING_CHAIN_DEG = 5;
++constexpr double DRIVE_CHAIN_IN = 3;
+ 
+-// ------------------------------------------------------------------
+-// Auton: claw_v17.py lines 44-46. UNTESTED.
+-// Sequence parity: claw close, 500 ms settle, raise lift 1 inch.
+-// Auton does NOT wait for the IMU (v17 parity).
+-// ------------------------------------------------------------------
+-constexpr double AUTON_COEF = 0.65;
++// UNTESTED carried parity auton and startup timing.
+ constexpr double AUTON_LIFT_INCHES = 1.0;
+ constexpr int AUTON_CLAW_SETTLE_MS = 500;
+-
+-constexpr int DRIVER_LOOP_MS = 20;  // v17 driver loop period
+-
++constexpr int EZ_STARTUP_DELAY_MS = 500;
+ }  // namespace cfg
+--- base/include/robot.hpp
++++ candidate/include/robot.hpp
+@@ -1,42 +1,22 @@
+ #pragma once
+-/**
+- * robot.hpp: chassis and team feature declarations for the
+- * EZ-Template variant. The ez::Drive chassis is constructed in
+- * src/main.cpp, following the EZ-Template example project shape.
+- *
+- * Everything here is UNTESTED scratch preparation.
+- */
+ 
+ #include "api.h"
+ #include "config.hpp"
+ 
+-// The chassis. In EZ-Template the Drive object IS the drivetrain
+-// abstraction: it owns the drive motors, the IMU, PID motions, slew,
+-// and driver-control helpers. Declared here, built in main.cpp.
+ namespace ez { class Drive; }
+ extern ez::Drive chassis;
++extern pros::Controller controller;
++extern pros::MotorGroup liftMotors;
++extern pros::Motor spinner;
++extern pros::adi::DigitalOut claw;
+ 
+-extern pros::Controller controller;
++// Single-cycle button/mechanism shell; true gives stock EZ opcontrol the drive.
++bool driver_features_poll();
++void driver_features_reset();  // ends features, never resets the master slider
+ 
+-// Mechanism devices (the chassis owns only the drive base).
+-extern pros::MotorGroup liftMotors;   // 7, 6, -4, -5 (green 18:1)
+-extern pros::Motor spinner;           // port 21 (green 18:1)
+-extern pros::adi::DigitalOut claw;    // three-wire port A
+-
+-// --- Team feature layer (v17 parity), src/driver_features.cpp ---
+-// EZ's built-in opcontrol (opcontrol_arcade_standard etc.) reads the
+-// controller itself and applies EZ's own input curve, so Thunder's
+-// driver rules (modes 30/70, turn 60 percent, smoothing-only, snap,
+-// defense) cannot ride inside it. driver_features.cpp is the parallel
+-// team loop that owns those rules and writes drive velocities
+-// directly; main.cpp's opcontrol() chooses between the two so he can
+-// feel EZ's stock drive first, then switch. See README "needs rework".
+-void team_opcontrol_loop();
+-
+-// --- Mechanisms, implemented in src/mechanisms.cpp ---
+ void claw_set(bool closed);
+ void claw_toggle();
+-void lift_set_pct(double pct);        // velocity-only, torque untouched
+-void lift_inches(double inches);      // v17 lift_inches mirror
++void lift_set_pct(double pct);
++void lift_inches(double inches);
+ void spinner_set_pct(double pct);
+-void mechanisms_initialize();         // lift brake HOLD + current pin
++void mechanisms_initialize();
+--- base/include/main.h
++++ candidate/include/main.h
+@@ -27,7 +27,8 @@
+ #endif
+ 
+ #ifdef __cplusplus
+-#include "EZ-Template/api.hpp"  // present only after EZ-Template is applied; see EZ-Template/APPLYING.md
++#include "EZ-Template/api.hpp"
++using namespace ez;  // EZ 4 no longer imports this namespace for team code.
+ #include "config.hpp"
+ #include "robot.hpp"
+ #include "autons.hpp"
+--- base/Makefile
++++ candidate/Makefile
+@@ -1,7 +1,6 @@
+-# Standard PROS project Makefile (template shape).
+-# NOTE (scaffold): the Makefile and common.mk generated by
+-# `pros conduct new` on the real toolchain supersede this file.
+-# It is included so the folder reads as a complete PROS project.
++# FLM-V2-PROS-EZ-002, migrated using PROS conductor.
++# Exact external EZ release; vendor code is unchanged.
++EZ_TEMPLATE_VERSION := 4.0.0-beta.6
+ 
+ ROOT=.
+ CEXTS:=c
+--- base/README.md
++++ candidate/README.md
+@@ -1,125 +1,70 @@
+-# EZ-Template Variant for 65714X (scratch preparation only)
++# FLM-V2-PROS-EZ-002: EZ as-is candidate
+ 
+-Status: **SCRATCH PREP. UNTESTED. NOTHING IN HERE HAS RUN ON A BRAIN OR A BOT.**
++EZ-Template 4.0.0-beta.6 / PROS kernel 4.2.3 / liblvgl 9.2.0.
++Migrated from the full EZ-001 handback; library files are official and unchanged.
++This candidate has compiled locally. Nothing here has been validated on a robot.
+ 
+-One of three template variants built overnight 2026-11-09/10 so Thunder
+-can test and pick. The plain PROS 4 scaffold stays at
+-`~/workspace/robotics-fresh/pros-scaffold/`; this folder is the
+-**EZ-Template** path. It does not touch v17 or v18, it is not on Drive,
+-and the PROS switch itself stays Thunder's undecided call.
++Stock EZ split arcade owns normal driving (left Y forward, right X turn).
++The team shell polls buttons and yields the chassis to EZ turn PID or the
++single raw continuous-defense-spin exception. There is no team stick profile,
++per-side factor, or driver slew. Drive current stays at the full setting.
+ 
+-## What this variant is
++| Control | Behavior |
++|---|---|
++| Up / Down | Master speed, 10..100%, step 10; starts 100 |
++| R2 (Fn) + Up / Down | Reserved; no action |
++| R2 + Left / Right | EZ PID turn -90 / +90 degrees, 60% |
++| Y | Defense toggle: capture heading/spin 90%, then EZ return at 40% |
++| B | Toggle claw; initialize closes it first |
++| L1 / L2 | Lift up/down, maximum 50%, EZ acceleration slew; HOLD on release |
++| R1 held | Spinner reverse 100% |
++| X / A | Decrease/increase both EZ curves live |
+ 
+-A PROS project shaped like the public EZ-Template example project: an
+-`ez::Drive chassis` built at file scope in `src/main.cpp` from two port
+-lists, an IMU port, wheel diameter, and wheel RPM; `initialize()` runs
+-`ez::ez_template_print()`, configures the driver curve and active
+-brake, calls `default_constants()` (in `src/autons.cpp`, the EZ
+-convention) to load PID, exit-condition, and slew constants, and
+-registers routines with `ez::as::AutonSelector`; `opcontrol()` calls
+-one of EZ's built-in drive schemes. EZ-Template itself is applied with
+-the PROS conductor or taken from its example project, never vendored;
+-see `include/EZ-Template/APPLYING.md`.
++Master speed uses EZ's native opcontrol maximum, persists across competition
++mode transitions, and resets only on program restart. It scales stock driving;
++snap and defense keep their independently specified speeds. The shell uses the
++same 10 ms cadence as EZ's exit timers. Lift, spinner and claw polling stay live
++through defense and PID turns. PID turns end on EZ's exits; 1 second is only a
++safety guard (also retained for defense return).
+ 
+-## What EZ-Template gives him over the plain scaffold
++Starting driver tunes are curve 2.1, active-brake kP 2.0 and EZ threshold 5.
++Curves are applied after SD initialization so 2.1 is established on startup;
++X/A tuning then uses EZ's own curve-button implementation. Heading-latch code
++is retained behind HEADING_HOLD_ENABLED=false. Setting it true intentionally
++requires a later EZ-based implementation; the old P correction is gone.
+ 
+-- **The fastest path to a driving, autonomous-capable base.** One
+-  constructor, tuned-by-formula PID drive/turn/swing motions
+-  (`pid_drive_set`, `pid_turn_set`, `pid_wait`), and a working driver
+-  control the day it compiles. The plain scaffold's auton helpers are
+-  dead reckoning by comparison.
+-- **Slew built in.** EZ ramps its auton motions natively (the
+-  `slew_*_constants_set` family). Slew was the number one PROS-glide
+-  factor in the Nov 7 movement research, and the plain scaffold had to
+-  hand-roll a limiter to get it. EZ has it as constants.
+-- **Exit conditions and chaining.** Motions end on measured settle
+-  behavior and can chain into the next motion, which is how EZ teams
+-  get fast, calm autons without a timeout table.
+-- **An auton selector on the brain screen**, so routines are chosen at
+-  the field instead of by recompiling.
+-- **Beginner-shaped documentation.** EZ's site is tutorials, not API
+-  dumps, which matches a first PROS season.
++One ez::slew instance serves both driver lift and lift_inches. Positions are
++motor degrees. Distance is 64.0; minimum output 25%; maximum output 50%.
++EZ 4 defines distance relative to full output 127, so this combination reaches
++50 after about 15.69 motor degrees, before 64. This arithmetic depends on the
++library semantics; the robot behavior is UNTESTED. Slew only accelerates.
++Release holds immediately; no team ramp-down or staged slow zone is added.
++Autonomous is only close claw, wait 500 ms, raise one inch, stop.
++The motors' internal position controller and all-four-motor position wait remain.
+ 
+-## What it costs
++All robot tunes and ports are in include/config.hpp. Every tune is UNTESTED.
++450 wheel RPM and placeholder 11.5-inch track width are carried unchanged.
++The old constructor already passed 450 with no ratio argument, so the migration
++keeps the same five arguments. Do not fold the 0.75 ratio in a second time.
+ 
+-- **Dependency weight: medium.** One template, actively maintained by
+-  EZ Robotics, versioned against PROS kernel releases. Lighter than
+-  LemLib (no odometry stack, no path assets), heavier than OkapiLib's
+-  frozen snapshot.
+-- **Learning curve: the shallowest of the three** for driving and
+-  basic auton. The curve steepens exactly at Thunder's feature set
+-  (below).
+-- **The driver layer fights his rules.** EZ's built-in opcontrol owns
+-  the sticks and applies its own input curve. The curve is set to 0
+-  (linear) here so the "never curve the joystick" rule holds as
+-  shipped, but his modes, snap, and defense still cannot live inside
+-  EZ's opcontrol; they are a parallel team loop
+-  (`src/driver_features.cpp`), and while that loop drives, EZ's
+-  driver assists are out of the path. This is the variant's real
+-  price, and it is structural, not a stub gap.
+-- **No odometry, no pose.** EZ knows distance and heading, not field
+-  position. Path following and pose correction are LemLib's ground.
+-- **Community support: strong.** Active docs site, tutorials, and a
+-  long forum history; smaller than LemLib's current wave.
++Build with the standard Windows PROS CLI plus ARM toolchain: run pros make from
++this project. The packet's PC installation is in its run directory tools/;
++tools/activate.ps1 there activates PROS in an existing PowerShell. New terminals
++also receive the registered user PATH and PROS_TOOLCHAIN. Build products are
++under bin/ and are ignored by Git.
+ 
+-## v17 feature map: what lands where
++Hardware work is owed to Thunder: CX-08 by-hand IMU and CX-09 wheels-up forward
++checks, then controlled mechanism/turn/defense/auton tests and tuning. These
++starting values will not be correct the first time and require robot tuning:
+ 
+-| v17 feature | In this variant | Fit |
+-|---|---|---|
+-| Ports / cartridges / reversals | `ez::Drive` constructor lists, negative = reversed; IMU port 15 | Clean |
+-| Torque 100, velocity-only | Mechanism motors pinned once; drive base under EZ's control (EZ commands velocity/voltage through its PID; its current behavior is library-defined, UNVERIFIED) | Mostly clean; drive-side torque story is EZ's, flagged |
+-| Per-motor scales 1.00/1.00/0.80/0.80 | Per-SIDE scale in `drive_sides_pct()` | Clean only because scales are uniform within a side; per-motor splits have no path (rework, below) |
+-| Modes 30/70, Up/Down step 10, persist | Team state in `driver_features.cpp` | Placed, but only in the team loop, not in EZ stock opcontrol |
+-| Stick smoothing (tau lag) | Team loop only; EZ curve defaults set to 0 (linear) so EZ stock drive does not shape the stick either | Placed with the seam noted |
+-| v17 knee map (`drive_map`) | NOT ported | Dropped on guardrail grounds; restoring it is Thunder's call |
+-| Heading hold | Team loop, heading from the chassis IMU getter | Placed; UNPROVEN until the by-hand IMU check |
+-| Snap turns (Fn+L/R, 90 deg, 1s cap) | EZ `pid_turn_set` wrapped in an elapsed-time cap in `driver_features.cpp` | Placed as a wrapper; EZ's exit conditions are not a wall-clock cap, so the 1s guarantee is team code and UNVERIFIED |
+-| Defense (Y, spin 90, return at 60) | Team loop spin; return via `pid_turn_set` | Placed; return velocity still v17's 60, v18's 40 is one config line |
+-| Claw (B toggle, startup close first) | `src/mechanisms.cpp`; close is the first line of `initialize()` | Clean |
+-| Lift (50 percent, HOLD, 64 deg/in) | `src/mechanisms.cpp` | Clean |
+-| Spinner (R1 held, reverse) | Polled in the team loop (and NOT present in EZ stock opcontrol) | Placed in team loop only |
+-| Auton (close, 500 ms, lift 1 in) | `auton_v17_parity()` registered with the selector | Placed; EZ calibrates in `initialize()`, so v17's "auton does not wait for IMU" parity is not available, same as LemLib |
++- Slider up is faster; down is slower. Reduce twitchiness with a lower value;
++  raise it if overall driving feels sluggish.
++- Curve up is gentler near stick center; down is more direct (EZ range 0..20).
++- Active brake up holds harder; down holds less (0 disables it).
++- Lift slew distance up is gentler/slower to reach speed; down is harsher/faster.
++  Increase it for jerking or shifting pins; decrease it for sluggish starts.
++- Lift minimum up starts sooner/harder; down is gentler. If the first press
++  does not move the lift, raise it slightly.
+ 
+-## Needs rework / honest limits
+-
+-- **Two drive paths, one robot.** `opcontrol()` ships EZ stock so the
+-  template can be felt as designed; the v17 feature layer is the other
+-  path. Picking this variant means eventually merging or choosing,
+-  and the merge (feeding processed inputs through EZ's own driver
+-  functions) is real work, not a stub completion.
+-- **The snap cap wrapper is a sketch.** EZ's exact exit-condition and
+-  IMU getter API surface is UNVERIFIED against installed headers; the
+-  shape (EZ motion plus an external time cap) is what the stub proves
+-  out, not the calls.
+-- **Per-motor scales inside a side** have no path through the Drive
+-  object.
+-- **EZ API names are UNVERIFIED** (no PROS toolchain on this VM);
+-  nothing here has been compiled. Names follow EZ-Template v3 docs
+-  and its example project; the first build on the PC settles them.
+-- **No drive, snap, or heading claim stands** until the wheels-up
+-  test and the by-hand IMU heading check pass. DRIVE_SIGN is
+-  UNVERIFIED on the PROS side (the team loop inherits it; EZ stock
+-  drive has its own sign conventions through the port lists).
+-
+-## How to adopt (when and if Thunder calls it)
+-
+-1. Install the PROS toolchain on the PC.
+-2. Start from the EZ-Template example project (or apply the template
+-   into this tree, see `include/EZ-Template/APPLYING.md`).
+-3. Copy this variant's `include/` and `src/` team files over it.
+-4. Build; fix API-name fallout if any.
+-5. Wheels-up test FIRST with EZ stock drive, then the by-hand IMU
+-   heading check, then run `team_opcontrol_loop()` and compare feel
+-   against v17 before tuning any PID constant.
+-
+-## Sources
+-
+-- EZ-Template documentation, Control Schemes (opcontrol_tank /
+-  opcontrol_arcade_standard / opcontrol_arcade_flipped, DELAY_TIME):
+-  https://ez-robotics.github.io/EZ-Template/tutorials/control_schemes
+-- EZ-Template example-project shape in the wild (chassis constructor
+-  with port lists and IMU port, ez_template_print, curve and active
+-  brake configuration, default_constants from autons.cpp, brake set):
+-  https://www.vexforum.com/t/drivetrain-pros/143357
+-- EZ-Template constructor argument order and the sensored first port:
+-  https://www.vexforum.com/t/ez-template-driver-not-changing/103892/5
++A compile is not robot validation. No drive, snap, heading or defense-return
++claim stands before the physical tests. Merge and robot operation are Thunder's gates.
+--- base/.gitignore
++++ candidate/.gitignore
+@@ -0,0 +1,4 @@
++bin/
++.d/
++compile_commands.json
++*.zip

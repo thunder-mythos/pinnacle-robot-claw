@@ -1,0 +1,2 @@
+Repeat Program Files scan exit: 2
+rg: C:/Program Files\WindowsApps: Access is denied. (os error 5)
