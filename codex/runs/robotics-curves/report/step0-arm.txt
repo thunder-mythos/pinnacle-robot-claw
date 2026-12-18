@@ -1,0 +1,87 @@
+
+../../../../.local/step0.elf:     file format elf32-littlearm
+
+
+Disassembly of section .hot_init:
+
+Disassembly of section .text:
+
+07800bcc <opcontrol>:
+ 7800bcc:	b508      	push	{r3, lr}
+ 7800bce:	f7ff ffd1 	bl	7800b74 <driver_features_reset()>
+ 7800bd2:	2100      	movs	r1, #0
+ 7800bd4:	4806      	ldr	r0, [pc, #24]	@ (7800bf0 <opcontrol+0x24>)
+ 7800bd6:	f000 e900 	blx	7800dd8 <___ZN2ez5Drive15drive_brake_setEN4pros18motor_brake_mode_eE_veneer>
+ 7800bda:	f7ff fb61 	bl	78002a0 <driver_features_poll()>
+ 7800bde:	b118      	cbz	r0, 7800be8 <opcontrol+0x1c>
+ 7800be0:	4803      	ldr	r0, [pc, #12]	@ (7800bf0 <opcontrol+0x24>)
+ 7800be2:	2101      	movs	r1, #1
+ 7800be4:	f000 e924 	blx	7800e30 <___ZN2ez5Drive25opcontrol_arcade_standardENS_6e_typeE_veneer>
+ 7800be8:	200a      	movs	r0, #10
+ 7800bea:	f000 e94a 	blx	7800e80 <__delay_veneer>
+ 7800bee:	e7f4      	b.n	7800bda <opcontrol+0xe>
+ 7800bf0:	07801240 	.word	0x07801240
+
+bin/cold.package.elf:     file format elf32-littlearm
+
+
+Disassembly of section .hot_init:
+
+Disassembly of section .text:
+
+03857cd4 <controller_get_digital_new_press>:
+ 3857cd4:	b570      	push	{r4, r5, r6, lr}
+ 3857cd6:	4605      	mov	r5, r0
+ 3857cd8:	460c      	mov	r4, r1
+ 3857cda:	f0d8 fcff 	bl	39306dc <controller_get_analog>
+ 3857cde:	4606      	mov	r6, r0
+ 3857ce0:	b145      	cbz	r5, 3857cf4 <controller_get_digital_new_press+0x20>
+ 3857ce2:	2d01      	cmp	r5, #1
+ 3857ce4:	d00f      	beq.n	3857d06 <controller_get_digital_new_press+0x32>
+ 3857ce6:	f7fb eef2 	blx	3853acc <__errno>
+ 3857cea:	2316      	movs	r3, #22
+ 3857cec:	6003      	str	r3, [r0, #0]
+ 3857cee:	f06f 4000 	mvn.w	r0, #2147483648	@ 0x80000000
+ 3857cf2:	bd70      	pop	{r4, r5, r6, pc}
+ 3857cf4:	2519      	movs	r5, #25
+ 3857cf6:	4628      	mov	r0, r5
+ 3857cf8:	f000 fe60 	bl	38589bc <internal_port_mutex_take>
+ 3857cfc:	b928      	cbnz	r0, 3857d0a <controller_get_digital_new_press+0x36>
+ 3857cfe:	f7fb eee6 	blx	3853acc <__errno>
+ 3857d02:	230d      	movs	r3, #13
+ 3857d04:	e7f2      	b.n	3857cec <controller_get_digital_new_press+0x18>
+ 3857d06:	251a      	movs	r5, #26
+ 3857d08:	e7f5      	b.n	3857cf6 <controller_get_digital_new_press+0x22>
+ 3857d0a:	4b0c      	ldr	r3, [pc, #48]	@ (3857d3c <controller_get_digital_new_press+0x68>)
+ 3857d0c:	1fa1      	subs	r1, r4, #6
+ 3857d0e:	f1a5 0219 	sub.w	r2, r5, #25
+ 3857d12:	201a      	movs	r0, #26
+ 3857d14:	b2c9      	uxtb	r1, r1
+ 3857d16:	fb00 3302 	mla	r3, r0, r2, r3
+ 3857d1a:	b146      	cbz	r6, 3857d2e <controller_get_digital_new_press+0x5a>
+ 3857d1c:	5c5a      	ldrb	r2, [r3, r1]
+ 3857d1e:	b93a      	cbnz	r2, 3857d30 <controller_get_digital_new_press+0x5c>
+ 3857d20:	2401      	movs	r4, #1
+ 3857d22:	4628      	mov	r0, r5
+ 3857d24:	545c      	strb	r4, [r3, r1]
+ 3857d26:	f000 fe77 	bl	3858a18 <internal_port_mutex_give>
+ 3857d2a:	4620      	mov	r0, r4
+ 3857d2c:	e7e1      	b.n	3857cf2 <controller_get_digital_new_press+0x1e>
+ 3857d2e:	545e      	strb	r6, [r3, r1]
+ 3857d30:	4628      	mov	r0, r5
+ 3857d32:	f000 fe71 	bl	3858a18 <internal_port_mutex_give>
+ 3857d36:	2000      	movs	r0, #0
+ 3857d38:	e7db      	b.n	3857cf2 <controller_get_digital_new_press+0x1e>
+ 3857d3a:	bf00      	nop
+ 3857d3c:	03a33f89 	.word	0x03a33f89
+
+bin/cold.package.elf:     file format elf32-littlearm
+
+
+Disassembly of section .hot_init:
+
+Disassembly of section .text:
+
+0393093a <pros::v5::Controller::get_digital_new_press(pros::controller_digital_e_t)>:
+ 393093a:	7800      	ldrb	r0, [r0, #0]
+ 393093c:	f727 b9ca 	b.w	3857cd4 <controller_get_digital_new_press>

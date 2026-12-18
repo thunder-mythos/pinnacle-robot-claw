@@ -1,0 +1,9 @@
+Y first read 0, then 0, 0 -> (EZ arcade calls, defense flag) [(1, 0), (1, 0), (1, 0)]
+Y first read 1, then 0, 0 -> (EZ arcade calls, defense flag) [(0, 1), (0, 1), (0, 1)]
+Y first read 2147483647, then 0, 0 -> (EZ arcade calls, defense flag) [(1, 0), (1, 0), (1, 0)]
+PASS (team ARM code, external calls stubbed, empty motor vectors)
+Python reference SHA-256 cc40133874e7ffc5293059f1b33002c67f2e2a44f4793a7621f12344a9773338
+PASS mode messages ['Drive A: EZ', 'Drive B: Caden', 'Drive A: EZ', 'Drive B: Caden'] and active brake re-anchored when returning to A
+PASS 1008 team polls including 500 Python ramp samples, four exact mV matches each
+PASS deadband, reversal, release, saturation, slow, master, invalid input, disconnect and restart
+Stubbed controller, time, lround, EZ and motor interfaces. No hardware or real-time timing claim.

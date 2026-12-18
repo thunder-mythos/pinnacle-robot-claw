@@ -1,5 +1,6 @@
 // Single-cycle feature shell around stock EZ opcontrol. UNTESTED on hardware.
 #include "main.h"
+#include "caden.hpp"
 
 #include <algorithm>
 #include <cmath>
@@ -7,6 +8,10 @@
 
 // The one master value lives for the program lifetime, not an opcontrol entry.
 static int master_speed_pct = cfg::MASTER_SPEED_START_PCT;
+static bool caden_selected = false;  // A on program start, like the slider this survives re-entry.
+static bool ramp_active = false;
+static caden::Ramp ramp;
+static std::uint32_t last_update_ms = 0;
 static bool defense_on = false;
 static double defense_heading_deg = 0.0;
 static bool turn_active = false;
@@ -88,7 +93,40 @@ static void defense_spin() {
     for (auto& motor : chassis.right_motors) motor.move_velocity(-rpm);
 }
 
+void driver_profile_display() {
+    controller.set_text(0, 0, caden_selected ? "Drive B: Caden" : "Drive A: EZ   ");
+}
+
+static void caden_drive(bool slow) {
+    const auto now = pros::millis();
+    if (ramp_active && now - last_update_ms < caden::PERIOD_MS) return;
+    if (!ramp_active) {
+        chassis.drive_brake_set(pros::E_MOTOR_BRAKE_BRAKE);
+        ramp = {};
+    }
+    last_update_ms = now;
+    const int move = controller.get_analog(pros::E_CONTROLLER_ANALOG_LEFT_Y);
+    const int steer = controller.get_analog(pros::E_CONTROLLER_ANALOG_RIGHT_X);
+    // A bad axis read must not become full voltage or leave the previous output latched.
+    const auto connection = controller.is_connected();
+    if (move < -127 || move > 127 || steer < -127 || steer > 127 || connection == 0 || connection == PROS_ERR) {
+        chassis.drive_set(0, 0);
+        ramp_active = false;
+        return;
+    }
+    ramp_active = true;
+    ramp.update(move, steer);
+    const double left = ramp.speed + ramp.turn;
+    const double right = ramp.speed - ramp.turn;
+    const double multiplier = (slow ? caden::SLOW : caden::NORMAL) * master_speed_pct / 100.0;
+    chassis.left_motors[0].move_voltage(caden::millivolts(left, caden::L1_SCALE, multiplier));
+    chassis.left_motors[1].move_voltage(caden::millivolts(left, caden::L2_SCALE, multiplier));
+    chassis.right_motors[0].move_voltage(caden::millivolts(right, caden::R1_SCALE, multiplier));
+    chassis.right_motors[1].move_voltage(caden::millivolts(right, caden::R2_SCALE, multiplier));
+}
+
 void driver_features_reset() {
+    ramp_active = false;
     defense_on = false;
     turn_stop();
     lift_set_pct(0);
@@ -97,40 +135,57 @@ void driver_features_reset() {
 }
 
 bool driver_features_poll() {
-    const bool fn = controller.get_digital(pros::E_CONTROLLER_DIGITAL_R2);
+    // Only 1 means pressed. PROS_ERR is nonzero and must never latch defense.
+    const bool fn = controller.get_digital(pros::E_CONTROLLER_DIGITAL_R2) == 1;
     // Always consume arrow edges, including reserved Fn+Up/Down.
-    const bool up = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_UP);
-    const bool down = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_DOWN);
-    const bool left = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_LEFT);
-    const bool right = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_RIGHT);
+    const bool up = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_UP) == 1;
+    const bool down = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_DOWN) == 1;
+    const bool left = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_LEFT) == 1;
+    const bool right = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_RIGHT) == 1;
     if (!fn) {
         if (up) master_speed_pct = std::min(master_speed_pct + cfg::SPEED_ADJ_STEP, cfg::SPEED_ADJ_MAX);
         if (down) master_speed_pct = std::max(master_speed_pct - cfg::SPEED_ADJ_STEP, cfg::SPEED_ADJ_MIN);
     }
-    // Native EZ maximum is the ONLY driver speed scaling used by team code.
+    // A uses EZ's maximum. B applies the same slider once after mixing.
     chassis.opcontrol_speed_max_set(ez_speed_from_pct(master_speed_pct));
 
-    if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_Y)) defense_toggle();
+    if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_Y) == 1) defense_toggle();
     if (fn && !defense_on && !turn_active) {
         if (left) turn_to_heading(chassis.drive_imu_get() - cfg::SNAP_TURN_DEG, cfg::TURN_MAX_PCT);
         else if (right) turn_to_heading(chassis.drive_imu_get() + cfg::SNAP_TURN_DEG, cfg::TURN_MAX_PCT);
     }
-    if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_B)) claw_toggle();
+    if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_B) == 1) claw_toggle();
 
     double lift_pct = 0;
-    if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L1)) lift_pct = cfg::LIFT_VEL_PCT;
-    if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L2)) lift_pct = -cfg::LIFT_VEL_PCT;
+    if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L1) == 1) lift_pct = cfg::LIFT_VEL_PCT;
+    if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L2) == 1) lift_pct = -cfg::LIFT_VEL_PCT;
     lift_set_pct(lift_pct);
-    spinner_set_pct(controller.get_digital(pros::E_CONTROLLER_DIGITAL_R1) ? cfg::SPINNER_VEL_PCT : 0);
+    spinner_set_pct(controller.get_digital(pros::E_CONTROLLER_DIGITAL_R1) == 1 ? cfg::SPINNER_VEL_PCT : 0);
 
     if (defense_on) {
+        ramp_active = false;
         defense_spin();
         return false;
     }
     if (turn_active) {
+        ramp_active = false;
         turn_poll();
         if (turn_active) return false;
     }
     heading_hold_observe();
+    if (fn && up) {
+        caden_selected = !caden_selected;
+        ramp_active = false;
+        if (!caden_selected) {
+            chassis.drive_brake_set(pros::E_MOTOR_BRAKE_COAST);
+            // Re-anchor EZ's brake here, never to the position before B drove.
+            chassis.opcontrol_drive_activebrake_set(cfg::DRIVER_ACTIVE_BRAKE_KP);
+        }
+        driver_profile_display();
+    }
+    if (caden_selected) {
+        caden_drive(fn);
+        return false;
+    }
     return true;
 }

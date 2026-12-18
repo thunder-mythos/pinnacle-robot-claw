@@ -1,0 +1,36 @@
+d7968f86bee585c08aaca8dd7d5c4a683488066f
+L1 = Motor(Ports.PORT10, GearSetting.RATIO_6_1, False)
+L2 = Motor(Ports.PORT9, GearSetting.RATIO_6_1, False)
+R1 = Motor(Ports.PORT1, GearSetting.RATIO_6_1, True)
+R2 = Motor(Ports.PORT2, GearSetting.RATIO_6_1, True)
+LiftL1 = Motor(Ports.PORT7, GearSetting.RATIO_18_1, False)
+LiftL2 = Motor(Ports.PORT6, GearSetting.RATIO_18_1, False)
+LiftR1 = Motor(Ports.PORT4, GearSetting.RATIO_18_1, True)
+LiftR2 = Motor(Ports.PORT5, GearSetting.RATIO_18_1, True)
+Claw = DigitalOut(brain.three_wire_port.a)
+RearSpinner = Motor(Ports.PORT21, GearSetting.RATIO_18_1, False)
+imu = Inertial(Ports.PORT15)
+constexpr int DRIVE_L1_PORT = 10;  // blue 6:1, forward
+constexpr int DRIVE_L2_PORT = 9;   // blue 6:1, forward
+constexpr int DRIVE_R1_PORT = 1;   // blue 6:1, reversed
+constexpr int DRIVE_R2_PORT = 2;   // blue 6:1, reversed
+constexpr int LIFT_L1_PORT = 7;    // green 18:1, forward
+constexpr int LIFT_L2_PORT = 6;    // green 18:1, forward
+constexpr int LIFT_R1_PORT = 4;    // green 18:1, reversed
+constexpr int LIFT_R2_PORT = 5;    // green 18:1, reversed
+constexpr int SPINNER_PORT = 21;  // green 18:1, forward; hardware removed
+constexpr int IMU_PORT = 15;
+constexpr char CLAW_ADI_PORT = 'A';
+constexpr int MOTOR_CURRENT_LIMIT_MA = 2500;
+ez::Drive chassis({cfg::DRIVE_L1_PORT, cfg::DRIVE_L2_PORT},
+                  {-cfg::DRIVE_R1_PORT, -cfg::DRIVE_R2_PORT},
+                  cfg::IMU_PORT, cfg::WHEEL_DIAMETER_IN, cfg::DRIVE_WHEEL_RPM);
+pros::MotorGroup liftMotors({cfg::LIFT_L1_PORT, cfg::LIFT_L2_PORT,
+                            -cfg::LIFT_R1_PORT, -cfg::LIFT_R2_PORT},
+                           pros::MotorGearset::green);
+pros::Motor spinner(cfg::SPINNER_PORT, pros::MotorGearset::green);
+pros::adi::DigitalOut claw(cfg::CLAW_ADI_PORT);
+    for (auto& motor : chassis.left_motors) motor.set_gearing(pros::E_MOTOR_GEAR_BLUE);
+    for (auto& motor : chassis.right_motors) motor.set_gearing(pros::E_MOTOR_GEAR_BLUE);
+    chassis.drive_current_limit_set(cfg::MOTOR_CURRENT_LIMIT_MA);
+Diff exit for config, auton, mechanisms, firmware, EZ, manifest, Makefile = 0

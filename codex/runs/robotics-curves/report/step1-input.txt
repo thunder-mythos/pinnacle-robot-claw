@@ -1,0 +1,4 @@
+Y first read 0, then 0, 0 -> (EZ arcade calls, defense flag) [(1, 0), (1, 0), (1, 0)]
+Y first read 1, then 0, 0 -> (EZ arcade calls, defense flag) [(0, 1), (0, 1), (0, 1)]
+Y first read 2147483647, then 0, 0 -> (EZ arcade calls, defense flag) [(1, 0), (1, 0), (1, 0)]
+PASS (team ARM code, external calls stubbed, empty motor vectors)
