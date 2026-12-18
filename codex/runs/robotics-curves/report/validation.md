@@ -32,3 +32,45 @@ pros make all
 From the checkout root use Python with unicorn 2.1.4 and pyelftools 0.33 (installed locally in .local/testlib, set PYTHONPATH to that directory). Run `python codex/runs/robotics-curves/tests/controller.py path/to/hot.package.elf`, appending `--baseline` only for the unmodified build. This executes the actual ARM team loop with external calls stubbed and empty motor vectors. It counts calls into EZ, without simulating EZ, RTOS timing, port contention or motor movement.
 
 [Before](step0-input.txt) · [After](step1-input.txt) · [Rebuild](step1.txt)
+
+## Step 2 — runtime comparison on the unverified base
+
+One firmware contains both paths. A starts on program launch. With the sticks centered, hold R2 and tap Up, then release R2. Check the controller's top line for Drive A or Drive B. A switch takes effect on the Up edge in normal driving. The shell ignores the chord while defense or a turn owns the drive. A held R2 keeps B in slow mode. The profile and master survive driver re-entry. The B ramp starts fresh after any handoff. Returning to A restores COAST and re-anchors EZ's active brake at the current position.
+
+- A uses the original EZ split arcade call. X/A adjust both curves live in A only. Restart to restore the baseline.
+- B uses left Y and right X divided by 127. The Python input was a percentage divided by 100. Each axis gets a strict deadband and a cube. Each ramp compares target and current magnitudes, including on reversal. Mix speed + turn on the left and speed − turn on the right. Apply Python's ±100 mix guard, individual factors, slow factor and team master, then limit each motor independently to ±12 V and round to mV. No vector rescaling. Full move plus full turn can request 18.5 V on one side before limiting.
+- B uses BRAKE and direct voltage commands. Invalid axes or a failed connection check stop B and clear the ramp. The mechanism shell continues every 10 ms. Python advances by 0.01 per iteration but sleeps 20 ms. B preserves that nominal pairing. Scheduler and screen overhead, actual timing, braking, controller quantization and physical feel remain unmeasured.
+- [Device comparison](devices.txt) matches all 11 v17 devices including the removed spinner still declared at port 21. Caden's older gearsets, opposite reversals, lift and claw bindings were excluded. Current stays at 2500 mA. No vendor changes, new PID, snap changes, heading implementation or Zach auton.
+
+### Build and test proof
+
+Two clean `pros make all` runs compiled the same runtime-selectable sources. Each replay covers both profiles. [Build A](step2-a.txt) · [Replay A](step2-a-profiles.txt) · [Build B](step2-b.txt) · [Replay B](step2-b-profiles.txt).
+
+Run `python codex/runs/robotics-curves/tests/profiles.py path/to/hot.package.elf path/to/caden-curves.py` with the Step 1 dependencies. The test checks the reference hash and loads only the Python constants and drive functions. It runs team ARM code with mocked motor vectors, clock, EZ, controller and rounding calls. It compares four mV commands for each of 500 inputs using identical normalized axes, including mixed saturation, slow mode, release, reversal and seeded random commands. It also checks switching, slider, failed reads and ramp restart. The test's vector offsets are specific to the pinned ARM build. The packet's Python is required for replay and is not bundled here.
+
+From the checkout, inspect just the robot project changes with `git diff d7968f8 2e1b788 -- codex/runs/FLM-V2-PROS-EZ-002/output` for Step 1 and `git diff 2e1b788 HEAD -- codex/runs/FLM-V2-PROS-EZ-002/output` for Step 2.
+
+### Drive tuning
+
+All values below are **UNTESTED** on this robot. Lowering each reverses the stated effect. Change one at a time. The fixed axis ranges, mix guard and V5 voltage bounds are interface limits.
+
+| Profile | UNTESTED starting value | Effect of increasing it and dependencies |
+|---|---|---|
+| A | Curve 2.1 on each axis | Gentler around center, dependent on stick travel and EZ curve settings |
+| A | Active brake kP 2.0 | Stronger correction at rest, possible oscillation with load or encoder noise |
+| A | Threshold 5 counts | Rejects more center drift and requires more initial travel |
+| Both | Master 100%, range 10–100%, step 10 | Higher selection or limits raise available output. A larger step makes coarser adjustments. Depends on battery and grip |
+| B | Deadband 0.05, cubic exponent 3 | Larger deadband rejects more drift. Higher odd power softens mid-stick response |
+| B | Move maximum 10 V, turn maximum 8.5 V | More straight speed or turning authority, reaches mixed saturation sooner. Depends on gearing, load and grip |
+| B | Move accel 100, friction 50 | Faster buildup or faster release respectively, dependent on timing and traction |
+| B | Turn accel 250, friction 500 | Sharper turn onset or faster unwind respectively, dependent on timing and inertia |
+| B | Step 0.01, period 20 ms | Larger step speeds both ramps. Longer period slows both. Depends on the 10 ms shell |
+| B | Normal 1.0, R2 slow 0.4 | More voltage in that mode up to saturation. Depends on master and battery |
+| B | L1, L2, R1, R2 factors each 1.0 | Raises only that motor's contribution up to saturation. Depends on wheel drag and gearing |
+
+### Thunder's checks
+
+1. Confirm charged brain and controller, radio or tether, paired master and correct running slot. Confirm driver enabled rather than disabled or autonomous under the competition switch. Wait for calibration and selector setup. Check for a brain exception and the controller profile message.
+2. With wheels clear and mechanisms secured, check left Y and right X separately at low master. Verify forward and both side signs against ports 10/9 and 1/2. If the profile changes but wheels do not move, focus on the drive wiring, motor telemetry and actual stick readings. If neither profile nor buttons respond, capture brain state, controller link and driver-mode entry first.
+3. Rotate by hand and verify changing IMU heading on port 15. Keep snap, heading and defense-return claims gated on that and wheels-up direction. Check claw, lift and ownership handoffs separately. No spinner movement is expected with its hardware removed.
+4. Compare A and B with the same master, battery and load. Start centered, release R2 for normal, check slow separately, then evaluate starts, releases, reversals and both mixed corners. Test reconnection and mode transitions under controlled conditions. Hardware approval, tuning and merge stay with Thunder.

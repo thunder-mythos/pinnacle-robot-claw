@@ -12,6 +12,7 @@ extern pros::adi::DigitalOut claw;
 
 // Single-cycle button/mechanism shell; true gives stock EZ opcontrol the drive.
 bool driver_features_poll();
+void driver_profile_display();
 void driver_features_reset();  // ends features, never resets the master slider
 
 void claw_set(bool closed);

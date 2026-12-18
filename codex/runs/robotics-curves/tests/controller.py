@@ -9,14 +9,16 @@ from unicorn.arm_const import (UC_ARM_REG_C1_C0_2, UC_ARM_REG_FPEXC, UC_ARM_REG_
 Y, ERR = 16, 0x7fffffff  # pros/misc.h and pros/error.h
 with open(sys.argv[1], 'rb') as f:
     elf = ELFFile(f)
-    symbols = {s.name: s['st_value'] for s in elf.get_section_by_name('.symtab').iter_symbols()}
+    entries = [(s.name, s['st_value']) for s in elf.get_section_by_name('.symtab').iter_symbols()]
+    symbols = dict(entries)
     data = [(s['sh_addr'], s.data()) for s in elf.iter_sections()
             if s['sh_flags'] & 2 and s['sh_type'] == 'SHT_PROGBITS']
-stubs = {addr & ~1: name for name, addr in symbols.items()
+# ARM and Thumb can have separate veneers with the same name.
+stubs = {addr & ~1: name for name, addr in entries
          if name.endswith('_veneer') or name in ('_Z12lift_set_pctd', '_Z15spinner_set_pctd', '_Z11claw_togglev')}
 
 
-def run(y):
+def machine():
     cpu = Uc(UC_ARCH_ARM, UC_MODE_ARM)
     cpu.mem_map(0x07800000, 0x100000)
     for addr, raw in data:
@@ -24,6 +26,11 @@ def run(y):
     cpu.reg_write(UC_ARM_REG_SP, 0x078ff000)
     cpu.reg_write(UC_ARM_REG_C1_C0_2, 0xf << 20)
     cpu.reg_write(UC_ARM_REG_FPEXC, 1 << 30)
+    return cpu
+
+
+def run(y):
+    cpu = machine()
     frames = []
     arcade = 0
 

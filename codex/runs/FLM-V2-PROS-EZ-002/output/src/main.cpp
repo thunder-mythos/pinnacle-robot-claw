@@ -51,9 +51,9 @@ void autonomous() {
 void opcontrol() {
     driver_features_reset();  // master slider deliberately survives re-entry
     chassis.drive_brake_set(pros::E_MOTOR_BRAKE_COAST);
+    driver_profile_display();
     while (true) {
-        // Only EZ reads/mixes/shapes the driving sticks. Yield chassis
-        // ownership to an EZ turn or the named continuous-spin exception.
+        // A stays stock. The shell owns B, EZ turns and defense exclusively.
         if (driver_features_poll()) chassis.opcontrol_arcade_standard(ez::SPLIT);
         pros::delay(ez::util::DELAY_TIME);
     }
