@@ -1,0 +1,17 @@
+Cleaning project
+Creating cold package with EZ-Template,libc,liblvgl,libm,libpros [OK]
+Stripping cold package  [DONE]
+Section sizes:
+   text	   data	    bss	  total	    hex	filename
+2.25MB  4.84KB  57.25MB  59.50MB 3b7dda8 bin/cold.package.elf
+Compiled src/autons.cpp [OK]
+Compiled src/driver_features.cpp [OK]
+Compiled src/main.cpp [OK]
+Compiled src/mechanisms.cpp [OK]
+Adding timestamp [OK]
+Linking hot project with ./bin/cold.package.elf and EZ-Template,libc,liblvgl,libm,libpros [OK]
+Section sizes:
+   text	   data	    bss	  total	    hex	filename
+ 4.54KB  20.00B  46.02MB  46.02MB 2e04f35 bin/hot.package.elf
+Creating cold package binary for VEX EDR V5 [DONE]
+Creating bin/hot.package.bin for VEX EDR V5 [DONE]

@@ -97,12 +97,13 @@ void driver_features_reset() {
 }
 
 bool driver_features_poll() {
-    const bool fn = controller.get_digital(pros::E_CONTROLLER_DIGITAL_R2);
+    // Only 1 means pressed. PROS_ERR is nonzero and must never latch defense.
+    const bool fn = controller.get_digital(pros::E_CONTROLLER_DIGITAL_R2) == 1;
     // Always consume arrow edges, including reserved Fn+Up/Down.
-    const bool up = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_UP);
-    const bool down = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_DOWN);
-    const bool left = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_LEFT);
-    const bool right = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_RIGHT);
+    const bool up = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_UP) == 1;
+    const bool down = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_DOWN) == 1;
+    const bool left = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_LEFT) == 1;
+    const bool right = controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_RIGHT) == 1;
     if (!fn) {
         if (up) master_speed_pct = std::min(master_speed_pct + cfg::SPEED_ADJ_STEP, cfg::SPEED_ADJ_MAX);
         if (down) master_speed_pct = std::max(master_speed_pct - cfg::SPEED_ADJ_STEP, cfg::SPEED_ADJ_MIN);
@@ -110,18 +111,18 @@ bool driver_features_poll() {
     // Native EZ maximum is the ONLY driver speed scaling used by team code.
     chassis.opcontrol_speed_max_set(ez_speed_from_pct(master_speed_pct));
 
-    if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_Y)) defense_toggle();
+    if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_Y) == 1) defense_toggle();
     if (fn && !defense_on && !turn_active) {
         if (left) turn_to_heading(chassis.drive_imu_get() - cfg::SNAP_TURN_DEG, cfg::TURN_MAX_PCT);
         else if (right) turn_to_heading(chassis.drive_imu_get() + cfg::SNAP_TURN_DEG, cfg::TURN_MAX_PCT);
     }
-    if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_B)) claw_toggle();
+    if (controller.get_digital_new_press(pros::E_CONTROLLER_DIGITAL_B) == 1) claw_toggle();
 
     double lift_pct = 0;
-    if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L1)) lift_pct = cfg::LIFT_VEL_PCT;
-    if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L2)) lift_pct = -cfg::LIFT_VEL_PCT;
+    if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L1) == 1) lift_pct = cfg::LIFT_VEL_PCT;
+    if (controller.get_digital(pros::E_CONTROLLER_DIGITAL_L2) == 1) lift_pct = -cfg::LIFT_VEL_PCT;
     lift_set_pct(lift_pct);
-    spinner_set_pct(controller.get_digital(pros::E_CONTROLLER_DIGITAL_R1) ? cfg::SPINNER_VEL_PCT : 0);
+    spinner_set_pct(controller.get_digital(pros::E_CONTROLLER_DIGITAL_R1) == 1 ? cfg::SPINNER_VEL_PCT : 0);
 
     if (defense_on) {
         defense_spin();
